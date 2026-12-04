@@ -3,6 +3,14 @@
 GoldHEN session plugin for Minecraft PlayStation 4 Edition 1.95 (CUSA00265)
 that lets the game join the LCE Server without PSN.
 
+## Join EU LCE
+
+The official server now runs on EU Game Host at `185.36.205.4:7865`.
+Use the [current Flint and Steel installer](https://github.com/Muiscxvibe/flint-and-steel-installers/releases/latest)
+even if the plugin is already installed. It updates the Join list, account-service address
+and public trust certificate, and keeps the existing console identity. Look for **EU LCE**,
+**EU LCE Battle**, **EU LCE Tumble** and **EU LCE Glide** in **Play Game → Join**.
+
 - `transport/`: session transport, account sign-in, join hooks and the signed
   anticheat client report (`client_report.c`).
 - `plugin/`: debug-action forwarding hooks, crash logger and the build script.
