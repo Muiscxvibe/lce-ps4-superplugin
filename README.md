@@ -6,18 +6,18 @@ that lets the game join the LCE Server without PSN.
 ## Join EU LCE
 
 The official server now runs on EU Game Host at `185.36.205.4:7865`.
-Use the [current Flint and Steel installer](https://github.com/Muiscxvibe/flint-and-steel-installers/releases/latest)
-even if the plugin is already installed. It updates the Join list, account-service address
-and public trust certificate, and keeps the existing console identity. Look for **EU LCE**,
-**EU LCE Battle**, **EU LCE Tumble** and **EU LCE Glide** in **Play Game → Join**.
+Update the [official PS4 plugin](https://github.com/Muiscxvibe/lce-ps4-superplugin/releases/latest)
+and fully relaunch Minecraft 1.95. The plugin updates the default Join list and sign-in
+address while keeping the existing console identity and any custom server configuration.
+Look for **EU LCE**, **EU LCE Battle**, **EU LCE Tumble** and **EU LCE Glide** in
+**Play Game → Join**. Sign in again with your existing LCE password the first time.
 
 - `transport/`: session transport, account sign-in, join hooks and the signed
   anticheat client report (`client_report.c`).
 - `plugin/`: debug-action forwarding hooks, crash logger and the build script.
 - `official-builds.json`: the list of official plugin builds. **The LCE
-  Server's anticheat reads this file from GitHub** to decide which plugin
-  builds are accepted (others are banned, listed outdated ones get an
-  update notice).
+  Server's anticheat uses the allowlist deployed from this file** to decide
+  which official builds can sign in. Listed outdated builds get an update notice.
 - Releases: each official build is a GitHub release with the `.prx` attached.
 
 The anticheat HMAC key (`client_report_key.h`) is generated locally and is
