@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "current": "r10-public-20261209140746",
+  "current": "r10-public-20261209161623",
   "builds": {
     "r10-public-20261128104810": {
       "prx_sha256": "8ac00b3d4fa676d6537c9b4704c5b5cbf149f5ceb525070a785cc58a230c38dc"
@@ -8,8 +8,8 @@
     "r10-public-20261204113434": {
       "prx_sha256": "6210593d63fbbf42118ce2094bca7f4cb9bc2b8003769577f63d50ae80f66443"
     },
-    "r10-public-20261209140746": {
-      "prx_sha256": "85ae273b5ceaba71c202d8066652c356794f322a71f7e9ba2274a6f7295bfa9c"
+    "r10-public-20261209161623": {
+      "prx_sha256": "4f88a8e22bf6219068268128874a5c6b49723387328e13c9e9d8cccf8d52d2c0"
     }
   },
   "outdated_plugin_builds": [
@@ -21,6 +21,7 @@
     "r10-public-20261127122523",
     "r10-public-20261204125339",
     "r10-public-20261209130338",
+    "r10-public-20261209140746",
     "r8-anticheat-20261117003204",
     "r8-anticheat-20261117051720",
     "r8-anticheat-20261117052841",
