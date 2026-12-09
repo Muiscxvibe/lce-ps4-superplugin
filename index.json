@@ -1,19 +1,19 @@
 {
   "items": [
     {
-      "description": "Official EU LCE plugin with shader-pack selection in server Options",
+      "description": "Official build r10-public-20261209130338",
       "files": [
         {
           "asset": "mc195_lce_session.prx",
           "path": "mc195_lce_session.prx",
-          "sha256": "969cb312ffd1aa195f0046119d4d40059b75f7eedc7f96b81c179a0cabce61cd",
-          "size": 9948496,
-          "url": "https://github.com/Muiscxvibe/lce-ps4-superplugin/releases/download/session-plugin-v20261204125339/mc195_lce_session.prx"
+          "sha256": "d376cfbe0b6fda933a184300dd853937f4b5b942b8c272574c2241c05cd75aa1",
+          "size": 9966448,
+          "url": "https://github.com/Muiscxvibe/lce-ps4-superplugin/releases/download/session-plugin-v20261209130338/mc195_lce_session.prx"
         }
       ],
       "id": "session-plugin",
       "name": "LCE Server plugin",
-      "version": "20261204125339"
+      "version": "20261209130338"
     }
   ],
   "repo": "plugin",
