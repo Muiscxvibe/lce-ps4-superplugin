@@ -1,0 +1,307 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.axolotl",
+    "texture_width": 64,
+    "texture_height": 64
+   },
+   "bones": [
+    {
+     "name": "body",
+     "pivot": [
+      -0.0,
+      4.5,
+      5.0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -4.0,
+        2.5,
+        -4.0
+       ],
+       "size": [
+        8.0,
+        4.0,
+        10.0
+       ],
+       "uv": [
+        0,
+        11
+       ]
+      },
+      {
+       "origin": [
+        -0.0,
+        2.5,
+        -3.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        9.0
+       ],
+       "uv": [
+        2,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "name": "head",
+     "pivot": [
+      -0.0,
+      4.5,
+      -4.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        -4.0,
+        2.5,
+        -9.0
+       ],
+       "size": [
+        8.0,
+        5.0,
+        5.0
+       ],
+       "uv": [
+        0,
+        1
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "top_gills",
+     "pivot": [
+      -0.0,
+      7.5,
+      -5.0
+     ],
+     "parent": "head",
+     "cubes": [
+      {
+       "origin": [
+        -4.0,
+        7.5,
+        -5.0
+       ],
+       "size": [
+        8.0,
+        3.0,
+        0.0
+       ],
+       "uv": [
+        3,
+        37
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "left_gills",
+     "pivot": [
+      4.0,
+      4.5,
+      -5.0
+     ],
+     "parent": "head",
+     "cubes": [
+      {
+       "origin": [
+        4.0,
+        2.5,
+        -5.0
+       ],
+       "size": [
+        3.0,
+        7.0,
+        0.0
+       ],
+       "uv": [
+        0,
+        40
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "right_gills",
+     "pivot": [
+      -4.0,
+      4.5,
+      -5.0
+     ],
+     "parent": "head",
+     "cubes": [
+      {
+       "origin": [
+        -7.0,
+        2.5,
+        -5.0
+       ],
+       "size": [
+        3.0,
+        7.0,
+        0.0
+       ],
+       "uv": [
+        11,
+        40
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "right_hind_leg",
+     "pivot": [
+      3.5,
+      3.5,
+      4.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        2.5,
+        -1.5,
+        4.0
+       ],
+       "size": [
+        3.0,
+        5.0,
+        0.0
+       ],
+       "uv": [
+        2,
+        13
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "left_hind_leg",
+     "pivot": [
+      -3.5,
+      3.5,
+      4.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        -5.5,
+        -1.5,
+        4.0
+       ],
+       "size": [
+        3.0,
+        5.0,
+        0.0
+       ],
+       "uv": [
+        2,
+        13
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "right_front_leg",
+     "pivot": [
+      3.5,
+      3.5,
+      -3.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        2.5,
+        -1.5,
+        -3.0
+       ],
+       "size": [
+        3.0,
+        5.0,
+        0.0
+       ],
+       "uv": [
+        2,
+        13
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "left_front_leg",
+     "pivot": [
+      -3.5,
+      3.5,
+      -3.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        -5.5,
+        -1.5,
+        -3.0
+       ],
+       "size": [
+        3.0,
+        5.0,
+        0.0
+       ],
+       "uv": [
+        2,
+        13
+       ],
+       "inflate": 0.001
+      }
+     ]
+    },
+    {
+     "name": "tail",
+     "pivot": [
+      -0.0,
+      4.5,
+      6.0
+     ],
+     "parent": "body",
+     "cubes": [
+      {
+       "origin": [
+        -0.0,
+        2.5,
+        6.0
+       ],
+       "size": [
+        0.0,
+        5.0,
+        12.0
+       ],
+       "uv": [
+        2,
+        19
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

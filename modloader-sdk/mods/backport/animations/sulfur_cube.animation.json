@@ -1,0 +1,17 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.sulfur_cube.squish": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "scale": [
+      "1.0 / (query.factor0 + 0.5)",
+      "query.factor0 + 0.5",
+      "1.0 / (query.factor0 + 0.5)"
+     ]
+    }
+   }
+  }
+ }
+}

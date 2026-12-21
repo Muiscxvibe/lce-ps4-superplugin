@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.tadpole.swim": {
+      "loop": true,
+      "bones": {
+        "tail": {
+          "rotation": [
+            0,
+            "(0.25 * math.sin(query.life_time * 20 * 0.3 * 57.29578) * 57.29578)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

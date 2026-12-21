@@ -1,0 +1,310 @@
+{
+ "goat": {
+  "ambient": "entity.goat.ambient",
+  "hurt": "entity.goat.hurt",
+  "death": "entity.goat.death"
+ },
+ "fox": {
+  "ambient": "entity.fox.ambient",
+  "hurt": "entity.fox.hurt",
+  "death": "entity.fox.death"
+ },
+ "hoglin": {
+  "ambient": "entity.hoglin.ambient",
+  "hurt": "entity.hoglin.hurt",
+  "death": "entity.hoglin.death"
+ },
+ "zoglin": {
+  "ambient": "entity.zoglin.ambient",
+  "hurt": "entity.zoglin.hurt",
+  "death": "entity.zoglin.death"
+ },
+ "frog": {
+  "ambient": "entity.frog.ambient",
+  "hurt": "entity.frog.hurt",
+  "death": "entity.frog.death"
+ },
+ "armadillo": {
+  "ambient": "entity.armadillo.ambient",
+  "hurt": "entity.armadillo.hurt",
+  "death": "entity.armadillo.death"
+ },
+ "axolotl": {
+  "ambient": "entity.axolotl.idle_air",
+  "hurt": "entity.axolotl.hurt",
+  "death": "entity.axolotl.death"
+ },
+ "warden": {
+  "ambient": "entity.warden.ambient",
+  "hurt": "entity.warden.hurt",
+  "death": "entity.warden.death"
+ },
+ "creaking": {
+  "ambient": "entity.creaking.ambient",
+  "hurt": "entity.creaking.sway",
+  "death": "entity.creaking.death"
+ },
+ "breeze": {
+  "ambient": "entity.breeze.idle_ground",
+  "hurt": "entity.breeze.hurt",
+  "death": "entity.breeze.death"
+ },
+ "bogged": {
+  "ambient": "entity.bogged.ambient",
+  "hurt": "entity.bogged.hurt",
+  "death": "entity.bogged.death"
+ },
+ "note": {
+  "iron_xylophone": "block.note_block.iron_xylophone",
+  "cow_bell": "block.note_block.cow_bell",
+  "didgeridoo": "block.note_block.didgeridoo",
+  "bit": "block.note_block.bit",
+  "banjo": "block.note_block.banjo",
+  "pling": "block.note_block.pling",
+  "trumpet": "block.note_block.trumpet",
+  "trumpet_exposed": "block.note_block.trumpet_exposed",
+  "trumpet_oxidized": "block.note_block.trumpet_oxidized",
+  "trumpet_weathered": "block.note_block.trumpet_weathered",
+  "zombie": "block.note_block.imitate.zombie",
+  "skeleton": "block.note_block.imitate.skeleton",
+  "creeper": "block.note_block.imitate.creeper",
+  "dragon": "block.note_block.imitate.ender_dragon",
+  "wither_skeleton": "block.note_block.imitate.wither_skeleton",
+  "piglin": "block.note_block.imitate.piglin"
+ },
+ "crafter": {
+  "craft": "block.crafter.craft",
+  "fail": "block.crafter.fail"
+ },
+ "camel": {
+  "ambient": "entity.camel.ambient",
+  "hurt": "entity.camel.hurt",
+  "death": "entity.camel.death",
+  "dash": "entity.camel.dash",
+  "dash_ready": "entity.camel.dash_ready"
+ },
+ "sniffer": {
+  "ambient": "entity.sniffer.idle",
+  "hurt": "entity.sniffer.hurt",
+  "death": "entity.sniffer.death"
+ },
+ "nautilus": {
+  "ambient": "entity.nautilus.ambient",
+  "hurt": "entity.nautilus.hurt",
+  "death": "entity.nautilus.death",
+  "dash": "entity.nautilus.dash",
+  "dash_land": "entity.nautilus.dash_land",
+  "dash_ready": "entity.nautilus.dash_ready",
+  "dash_ready_land": "entity.nautilus.dash_ready_land"
+ },
+ "happy_ghast": {
+  "ambient": "entity.happy_ghast.ambient",
+  "hurt": "entity.happy_ghast.hurt",
+  "death": "entity.happy_ghast.death"
+ },
+ "zombie_nautilus": {
+  "ambient": "entity.zombie_nautilus.ambient",
+  "hurt": "entity.zombie_nautilus.hurt",
+  "death": "entity.zombie_nautilus.death",
+  "dash": "entity.zombie_nautilus.dash",
+  "dash_land": "entity.zombie_nautilus.dash_land",
+  "dash_ready": "entity.zombie_nautilus.dash_ready",
+  "dash_ready_land": "entity.zombie_nautilus.dash_ready_land"
+ },
+ "copper_golem": {
+  "hurt": "entity.copper_golem.hurt",
+  "death": "entity.copper_golem.death",
+  "item_drop": "entity.copper_golem.item_drop",
+  "item_no_drop": "entity.copper_golem.item_no_drop"
+ },
+ "glow_squid": {
+  "ambient": "entity.glow_squid.ambient",
+  "hurt": "entity.glow_squid.hurt",
+  "death": "entity.glow_squid.death"
+ },
+ "allay": {
+  "ambient": "entity.allay.ambient_without_item",
+  "hurt": "entity.allay.hurt",
+  "death": "entity.allay.death"
+ },
+ "tadpole": {
+  "hurt": "entity.tadpole.hurt",
+  "death": "entity.tadpole.death"
+ },
+ "parched": {
+  "ambient": "entity.parched.ambient",
+  "hurt": "entity.parched.hurt",
+  "death": "entity.parched.death",
+  "step": "entity.parched.step"
+ },
+ "camel_husk": {
+  "ambient": "entity.camel_husk.ambient",
+  "hurt": "entity.camel_husk.hurt",
+  "death": "entity.camel_husk.death",
+  "dash": "entity.camel_husk.dash",
+  "dash_ready": "entity.camel_husk.dash_ready",
+  "eat": "entity.camel_husk.eat",
+  "saddle": "entity.camel_husk.saddle",
+  "sit": "entity.camel_husk.sit",
+  "stand": "entity.camel_husk.stand",
+  "step": "entity.camel_husk.step",
+  "step_sand": "entity.camel_husk.step_sand"
+ },
+ "strider": {
+  "ambient": "entity.strider.ambient",
+  "hurt": "entity.strider.hurt",
+  "death": "entity.strider.death",
+  "step": "entity.strider.step",
+  "step_lava": "entity.strider.step_lava",
+  "happy": "entity.strider.happy",
+  "retreat": "entity.strider.retreat",
+  "eat": "entity.strider.eat",
+  "saddle": "entity.strider.saddle"
+ },
+ "spyglass": {
+  "use": "item.spyglass.use",
+  "stop_using": "item.spyglass.stop_using"
+ },
+ "sulfur_cube": {
+  "hurt": "entity.sulfur_cube.hurt",
+  "death": "entity.sulfur_cube.death",
+  "jump": "entity.sulfur_cube.jump",
+  "squish": "entity.sulfur_cube.squish",
+  "bounce": "entity.sulfur_cube.bounce",
+  "absorb": "entity.sulfur_cube.absorb",
+  "eject": "entity.sulfur_cube.eject",
+  "bucket_fill": "item.bucket.fill_sulfur_cube",
+  "bucket_empty": "item.bucket.empty_sulfur_cube"
+ },
+ "small_sulfur_cube": {
+  "hurt": "entity.small_sulfur_cube.hurt",
+  "death": "entity.small_sulfur_cube.death",
+  "eat": "entity.small_sulfur_cube.eat",
+  "jump": "entity.small_sulfur_cube.jump",
+  "squish": "entity.small_sulfur_cube.squish"
+ },
+ "sulfur_cube_bouncy": {
+  "hit": "entity.sulfur_cube.bouncy.hit",
+  "push": "entity.sulfur_cube.bouncy.push"
+ },
+ "sulfur_cube_explosive": {
+  "hit": "entity.sulfur_cube.explosive.hit",
+  "push": "entity.sulfur_cube.explosive.push"
+ },
+ "sulfur_cube_fast_flat": {
+  "hit": "entity.sulfur_cube.fast_flat.hit",
+  "push": "entity.sulfur_cube.fast_flat.push"
+ },
+ "sulfur_cube_fast_sliding": {
+  "hit": "entity.sulfur_cube.fast_sliding.hit",
+  "push": "entity.sulfur_cube.fast_sliding.push"
+ },
+ "sulfur_cube_high_resistance": {
+  "hit": "entity.sulfur_cube.high_resistance.hit",
+  "push": "entity.sulfur_cube.high_resistance.push"
+ },
+ "sulfur_cube_hot": {
+  "hit": "entity.sulfur_cube.hot.hit",
+  "push": "entity.sulfur_cube.hot.push"
+ },
+ "sulfur_cube_light": {
+  "hit": "entity.sulfur_cube.light.hit",
+  "push": "entity.sulfur_cube.light.push"
+ },
+ "sulfur_cube_regular": {
+  "hit": "entity.sulfur_cube.regular.hit",
+  "push": "entity.sulfur_cube.regular.push"
+ },
+ "sulfur_cube_slow_bouncy": {
+  "hit": "entity.sulfur_cube.slow_bouncy.hit",
+  "push": "entity.sulfur_cube.slow_bouncy.push"
+ },
+ "sulfur_cube_slow_flat": {
+  "hit": "entity.sulfur_cube.slow_flat.hit",
+  "push": "entity.sulfur_cube.slow_flat.push"
+ },
+ "sulfur_cube_slow_sliding": {
+  "hit": "entity.sulfur_cube.slow_sliding.hit",
+  "push": "entity.sulfur_cube.slow_sliding.push"
+ },
+ "sulfur_cube_sticky": {
+  "hit": "entity.sulfur_cube.sticky.hit",
+  "push": "entity.sulfur_cube.sticky.push"
+ },
+ "_single": {
+  "warden_emerge": "entity.warden.emerge",
+  "warden_dig": "entity.warden.dig",
+  "warden_roar": "entity.warden.roar",
+  "warden_sniff": "entity.warden.sniff",
+  "warden_heartbeat": "entity.warden.heartbeat",
+  "warden_sonic_charge": "entity.warden.sonic_charge",
+  "warden_sonic_boom": "entity.warden.sonic_boom",
+  "warden_attack_impact": "entity.warden.attack_impact",
+  "warden_agitated": "entity.warden.agitated",
+  "warden_listening": "entity.warden.listening",
+  "warden_tendril_clicks": "entity.warden.tendril_clicks",
+  "breeze_charge": "entity.breeze.charge",
+  "breeze_shoot": "entity.breeze.shoot",
+  "breeze_inhale": "entity.breeze.inhale",
+  "breeze_jump": "entity.breeze.jump",
+  "breeze_land": "entity.breeze.land",
+  "breeze_deflect": "entity.breeze.deflect",
+  "breeze_slide": "entity.breeze.slide",
+  "breeze_whirl": "entity.breeze.whirl",
+  "wind_burst": "entity.wind_charge.wind_burst",
+  "mace_smash": "item.mace.smash_ground",
+  "goat_horn_ponder": "item.goat_horn.sound.0",
+  "goat_horn_sing": "item.goat_horn.sound.1",
+  "goat_horn_seek": "item.goat_horn.sound.2",
+  "goat_horn_feel": "item.goat_horn.sound.3",
+  "goat_horn_admire": "item.goat_horn.sound.4",
+  "goat_horn_call": "item.goat_horn.sound.5",
+  "goat_horn_yearn": "item.goat_horn.sound.6",
+  "goat_horn_dream": "item.goat_horn.sound.7",
+  "spear_use": "item.spear.use",
+  "amethyst_resonate_1": "block.amethyst_block.resonate@0",
+  "amethyst_resonate_2": "block.amethyst_block.resonate@1",
+  "amethyst_resonate_3": "block.amethyst_block.resonate@2",
+  "amethyst_resonate_4": "block.amethyst_block.resonate@3",
+  "spear_hit_1": "item.spear.hit@0",
+  "spear_hit_2": "item.spear.hit@1",
+  "spear_hit_3": "item.spear.hit@2",
+  "spear_attack_1": "item.spear.attack@0",
+  "spear_attack_2": "item.spear.attack@1",
+  "spear_attack_3": "item.spear.attack@2",
+  "spear_use_wood": "item.spear_wood.use",
+  "spear_hit_wood_1": "item.spear_wood.hit@0",
+  "spear_hit_wood_2": "item.spear_wood.hit@1",
+  "spear_hit_wood_3": "item.spear_wood.hit@2",
+  "spear_attack_wood_1": "item.spear_wood.attack@0",
+  "spear_attack_wood_2": "item.spear_wood.attack@1",
+  "spear_attack_wood_3": "item.spear_wood.attack@2",
+  "spear_lunge_1": "item.spear.lunge_1",
+  "spear_lunge_2": "item.spear.lunge_2",
+  "spear_lunge_3": "item.spear.lunge_3",
+  "copper_bulb_toggle": "block.copper_bulb.turn_on",
+  "pot_insert_1": "block.decorated_pot.insert@0",
+  "pot_insert_2": "block.decorated_pot.insert@1",
+  "pot_insert_3": "block.decorated_pot.insert@2",
+  "pot_insert_4": "block.decorated_pot.insert@3",
+  "pot_insert_fail_1": "block.decorated_pot.insert_fail@0",
+  "pot_shatter_1": "block.decorated_pot.shatter@0",
+  "pot_insert_fail_2": "block.decorated_pot.insert_fail@1",
+  "pot_shatter_2": "block.decorated_pot.shatter@1",
+  "pot_insert_fail_3": "block.decorated_pot.insert_fail@2",
+  "pot_shatter_3": "block.decorated_pot.shatter@2",
+  "pot_insert_fail_4": "block.decorated_pot.insert_fail@3",
+  "pot_shatter_4": "block.decorated_pot.shatter@3",
+  "pot_insert_fail_5": "block.decorated_pot.insert_fail@4",
+  "pot_shatter_5": "block.decorated_pot.shatter@4",
+  "pot_break": "block.decorated_pot.break@0",
+  "pot_break_v2": "block.decorated_pot.break@1",
+  "pot_break_v3": "block.decorated_pot.break@2",
+  "pot_break_v4": "block.decorated_pot.break@3",
+  "pot_step": "block.decorated_pot.step@0",
+  "pot_step_v2": "block.decorated_pot.step@1",
+  "pot_step_v3": "block.decorated_pot.step@2",
+  "pot_step_v4": "block.decorated_pot.step@3",
+  "pot_step_v5": "block.decorated_pot.step@4"
+ }
+}
