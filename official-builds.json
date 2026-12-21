@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "current": "r10-public-20261221045300",
+  "current": "r10-public-20261221071816",
   "builds": {
     "r10-public-20261128104810": {
       "prx_sha256": "8ac00b3d4fa676d6537c9b4704c5b5cbf149f5ceb525070a785cc58a230c38dc"
@@ -8,8 +8,8 @@
     "r10-public-20261204113434": {
       "prx_sha256": "6210593d63fbbf42118ce2094bca7f4cb9bc2b8003769577f63d50ae80f66443"
     },
-    "r10-public-20261221045300": {
-      "prx_sha256": "124fafee93603a8a27eee596b6e225142ac08626b4c144d7ba580ecffa73c46d",
+    "r10-public-20261221071816": {
+      "prx_sha256": "27684bb9ed8b67dd2e2107a76a288cf7847906834cb421b43857129cde849719",
       "anticheat": 3
     }
   },
@@ -24,6 +24,7 @@
     "r10-public-20261209130338",
     "r10-public-20261209140746",
     "r10-public-20261209161623",
+    "r10-public-20261221045300",
     "r8-anticheat-20261117003204",
     "r8-anticheat-20261117051720",
     "r8-anticheat-20261117052841",
