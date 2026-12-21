@@ -1,0 +1,238 @@
+-- Java 26.2 sulfur spike (SulfurSpikeBlock extends SpeleothemBlock, the pointed dripstone's own base class): one block, ten states = direction x
+-- thickness, the same support, tip direction, thickness, shapes and falling-stalactite rules as lib the pointed dripstone (copied from
+-- caves_cliffs_1/pointed_dripstone.lua), strength 1.5, blast resistance 3 (the jar), any pickaxe. Recipe (jar): four spikes in a 2x2 -> 1 sulfur.
+-- Growth (SpeleothemBlock.randomTick, done): see plan_growth: on a block of sulfur, max piece count 2. Dripping (PointedDripstoneBlock only: the cauldron
+-- filling and the mud -> clay drip) is not part of SulfurSpikeBlock. Not done: the random horizontal offset, the stalagmite fall-damage doubling.
+local art = require("lib.art")
+local D = require("lib.blockdef")
+local A = art.c
+local K = "backport:sulfur_spike"
+local THICK = {"tip", "tip_merge", "frustum", "middle", "base"}
+local DIRS = {"up", "down"}
+local function tex(d, t) return "backport:sulfur_spike_" .. DIRS[d] .. "_" .. THICK[t] end
+local function state(d, t) return (d - 1) * 5 + (t - 1) end
+
+local PAL = {d = A(0x9a8a1c), m = A(0xc9b82e), l = A(0xe6d95a)}
+local function pic(d, t)   -- a tapering column: wide at the base, thin at the tip (tip toward the top for "down"? no: up = tip on top)
+  local width = ({2, 2, 4, 6, 8})[t]
+  local rows = {}
+  for y = 0, 15 do
+    local row = {}
+    for x = 0, 15 do
+      local from_tip = (d == 1) and y or (15 - y)
+      local half = (t == 5) and 4 or (t == 4) and 3 or (t == 3) and 2.5 or math.min(width / 2, 0.6 + from_tip * width / 32)
+      local dx = math.abs(x - 7.5)
+      row[#row + 1] = (dx <= half) and ((x < 7.5) and "l" or (dx > half - 1) and "d" or "m") or "."
+    end
+    rows[#rows + 1] = table.concat(row)
+  end
+  return art.paint(rows, PAL)
+end
+
+-- shapes (1/16) per thickness / direction (PointedDripstoneBlock static shapes)
+local function box(d, t)
+  if t == 2 then return {5, 0, 5, 11, 16, 11} end        -- tip_merge
+  if t == 1 then return d == 1 and {5, 0, 5, 11, 11, 11} or {5, 5, 5, 11, 16, 11} end   -- tip
+  if t == 3 then return {3, 0, 3, 13, 16, 13} end        -- frustum
+  if t == 4 then return {2, 0, 2, 14, 16, 14} end        -- middle
+  return {4, 0, 4, 12, 16, 12}                           -- base
+end
+local THICK_ORDER = {1, 2, 3, 4, 5}   -- tip, tip_merge, frustum, middle, base as indexes of THICK
+
+local def = {
+  id = "sulfur_spike", update = "chaos_cubed", java = "26.2", title = "Sulfur spike", default = true,
+  needs = {"cinnabar_sulfur"}, textures = {}, blocks = {}, models = {}, recipes = {},
+}
+local variants, vboxes = {{}}, {}
+for d = 1, 2 do
+  for t = 1, 5 do
+    def.textures[#def.textures + 1] = D.tex(tex(d, t), pic(d, t))
+    vboxes[#vboxes + 1] = {box(d, t)}
+    if state(d, t) > 0 then variants[#variants + 1] = {name = "Sulfur Spike", texture = tex(d, t)} end
+  end
+end
+local b = D.block(K, "Sulfur Spike", {hardness = 1500, resistance = 3000, material = 0, sound = 0, texture = tex(1, 1), tab = "minecraft:decorations"})
+b.variants, b.variant_boxes, b.drop_base, b.random_tick = variants, vboxes, true, true
+b.placement = nil
+def.blocks[1] = b
+def.recipes[1] = {key = "backport:sulfur_from_spikes", result = "backport:sulfur", count = 1, width = 2, height = 2, cells = {K, K, K, K}}
+local CROSS = [[{"textures": {"cross": "%s"}, "elements": [
+  {"from": [0.8, 0, 8], "to": [15.2, 16, 8], "shade": false, "rotation": {"origin": [8, 8, 8], "axis": "y", "angle": 45, "rescale": true},
+   "faces": {"north": {"uv": [0, 0, 16, 16], "texture": "#cross"}, "south": {"uv": [0, 0, 16, 16], "texture": "#cross"}}},
+  {"from": [8, 0, 0.8], "to": [8, 16, 15.2], "shade": false, "rotation": {"origin": [8, 8, 8], "axis": "y", "angle": 45, "rescale": true},
+   "faces": {"west": {"uv": [0, 0, 16, 16], "texture": "#cross"}, "east": {"uv": [0, 0, 16, 16], "texture": "#cross"}}}]}]]
+for d = 1, 2 do
+  for t = 1, 5 do def.models[#def.models + 1] = {block = K, layer = "cutout", json = CROSS:format(tex(d, t)), variant = state(d, t)} end
+end
+
+-- ---- the rules, pure so the tests can run them on a fake world
+-- cell(dx, dy, dz) -> nil (a block that does not hold it: air, a plant ...), "solid", or a state number of a pointed dripstone
+local NOT_STURDY = {}
+for _, id in ipairs({0, 6, 8, 9, 10, 11, 27, 28, 30, 31, 32, 37, 38, 39, 40, 50, 51, 55, 59, 63, 64, 65, 66, 68, 69, 70, 71, 72, 75, 76,
+                     77, 78, 83, 90, 93, 94, 96, 104, 105, 106, 115, 131, 132, 140, 141, 142, 143, 147, 148, 149, 150, 157, 171, 175}) do
+  NOT_STURDY[id] = true
+end
+function def.sturdy(id) return id == nil or id < 0 or not NOT_STURDY[id & 0xfff] end
+local function dir_of(s) return s // 5 + 1 end
+local function thick_of(s) return s % 5 + 1 end
+-- can the block with its tip pointing `d` (1 up, 2 down) stay here: support behind the tip (below for up, above for down)
+local function survives(cell, d)
+  local behind = cell(0, d == 1 and -1 or 1, 0)
+  if behind == "solid" then return true end
+  return type(behind) == "number" and dir_of(behind) == d
+end
+function def.tip_direction(cell, preferred)   -- the preferred direction if it can stay, else the other, else none (calculateTipDirection)
+  preferred = preferred or 1
+  local other = preferred == 1 and 2 or 1
+  if survives(cell, preferred) then return preferred end
+  if survives(cell, other) then return other end
+  return nil
+end
+-- calculateDripstoneThickness
+function def.thickness(cell, d, merging)
+  local step = d == 1 and 1 or -1
+  local ahead = cell(0, step, 0)
+  if type(ahead) == "number" and dir_of(ahead) ~= d then   -- a dripstone pointing back at it
+    return (merging or thick_of(ahead) == 2) and 2 or 1
+  end
+  if not (type(ahead) == "number" and dir_of(ahead) == d) then return 1 end
+  local ta = thick_of(ahead)
+  if ta == 1 or ta == 2 then return 3 end
+  local behind = cell(0, -step, 0)
+  return (type(behind) == "number" and dir_of(behind) == d) and 4 or 5
+end
+function def.next_state(cell, merging, preferred)   -- the state it should have here, or nil to break
+  local d = def.tip_direction(cell, preferred)
+  if not d then return nil end
+  return state(d, def.thickness(cell, d, merging ~= false))
+end
+
+-- ---- growth (SpeleothemBlock.randomTick, sulfur's own constants): chance 0.011377778 per random tick; the stalactite START (the top piece, whose block above
+-- is not a spike) grows when the block above it is a block of sulfur (SulfurSpikeBlock.blockToGrowOn; no water needed, unlike dripstone); the tip is
+-- searched through at most 2 pieces (SulfurSpikeBlock.getMaxGrowthLength = 2, the default is 7); then half the time the stalactite grows one piece down,
+-- else a stalagmite starts below it (up to 10 blocks down). get(dx, dy, dz) -> "air" | "water_source" | "water" | "lava" | "sulfur" | "solid" | "plant" | state number
+local GROW_CHANCE = 0.011377778
+local MAX_LENGTH = 2
+local function pointed(c, d) return type(c) == "number" and (d == nil or dir_of(c) == d) end
+local function fluid(c) return c == "water_source" or c == "water" or c == "lava" end
+local function unmerged_tip(c, d) return pointed(c, d) and thick_of(c) == 1 end
+local function can_tip_grow(get, dx, dy, dz, d)   -- canTipGrow: the space ahead of the tip is free or an opposite tip
+  local ahead = get(dx, dy + (d == 1 and 1 or -1), dz)
+  if fluid(ahead) then return false end
+  if ahead == "air" then return true end
+  return unmerged_tip(ahead, d == 1 and 2 or 1)
+end
+function def.plan_growth(get, roll_a, roll_b)
+  if roll_a >= GROW_CHANCE then return nil end
+  if not (pointed(get(0, 0, 0), 2) and get(0, 1, 0) == "sulfur") then return nil end
+  local ty
+  for i = 0, MAX_LENGTH do
+    local c = get(0, -i, 0)
+    if not pointed(c, 2) then return nil end
+    if thick_of(c) == 1 then ty = -i break end
+    if thick_of(c) == 2 then return nil end
+  end
+  if not ty or not can_tip_grow(get, 0, ty, 0, 2) then return nil end
+  if roll_b < 0.5 then return {{0, ty - 1, 0, state(2, 1)}} end
+  for i = 1, 10 do   -- growStalagmiteBelow
+    local y = ty - i
+    local c = get(0, y, 0)
+    if fluid(c) then return nil end
+    if unmerged_tip(c, 1) and can_tip_grow(get, 0, y, 0, 1) then return {{0, y + 1, 0, state(1, 1)}} end
+    local support = get(0, y - 1, 0)
+    if (support == "solid" or pointed(support, 1)) and (c == "air" or c == "plant") and not fluid(get(0, y - 1, 0)) then return {{0, y, 0, state(1, 1)}} end
+    if not (c == "air" or c == "plant") then return nil end
+  end
+  return nil
+end
+
+function def.behaviour(ctx)
+  local function cell_at(e)
+    return function(dx, dy, dz)
+      local x, y, z = e.x + dx, e.y + dy, e.z + dz
+      if y < 0 or y > 255 then return nil end
+      local st = lce.block_state(e.level, x, y, z)
+      if st then
+        if st.key == K then return st.variant end
+        return "solid"
+      end
+      local id = lce.get_block(e.level, x, y, z)
+      if id and id > 0 and def.sturdy(id) then return "solid" end
+      return nil
+    end
+  end
+  -- A piece that lost its support: a stalactite falls (PointedDripstoneBlock.spawnFallingStalactite: every piece down to the tip becomes a
+  -- falling block, the tip hurts 1 per block of the stalactite's length, at least 6, up to 40); a stalagmite breaks. Without the world service
+  -- (or when it refuses) the piece breaks and drops itself.
+  local function break_piece(e)
+    lce.set_block(e.level, e.x, e.y, e.z, "minecraft:air", 0)
+    lce.drop_item(e.level, e.x, e.y, e.z, K, 1)
+  end
+  local function release(e, st)
+    if dir_of(st.variant) ~= 2 or not (lce.container and lce.container.spawn_falling_block) then return break_piece(e) end
+    local pieces = {}
+    for dy = 0, -40, -1 do
+      local p = lce.block_state(e.level, e.x, e.y + dy, e.z)
+      if not p or p.key ~= K or dir_of(p.variant) ~= 2 then break end
+      pieces[#pieces + 1] = {y = e.y + dy, tip = thick_of(p.variant) <= 2}
+      if thick_of(p.variant) <= 2 then break end
+    end
+    for i = #pieces, 1, -1 do   -- the tip first: its removal does not disturb the pieces above (they fall in this loop)
+      local pc = pieces[i]
+      local hurt = pc.tip and math.min(40000, math.max(1 + e.y - pc.y, 6) * 1000) or 0
+      local rc = lce.container.spawn_falling_block(e.x, pc.y, e.z, hurt)
+      if rc ~= 0 then break_piece({level = e.level, x = e.x, y = pc.y, z = e.z}) end
+    end
+  end
+  local function update(e, placed)
+    local st = lce.block_state(e.level, e.x, e.y, e.z)
+    if not st or st.key ~= K then return end
+    local sneaking, preferred = false, dir_of(st.variant)   -- a neighbour change keeps the tip direction if it still holds
+    if placed and e.player then
+      local ps = lce.player and lce.player.state(e.player)
+      sneaking = ps and ps.sneaking or false
+      -- Java: getNearestLookingVerticalDirection().getOpposite(): looking down (pitch > 0) -> tip up, looking up -> tip down
+      if ps and ps.pitch then preferred = ps.pitch > 0 and 1 or 2 end
+    end
+    local nxt = def.next_state(cell_at(e), not sneaking, preferred)   -- Java: sneaking while placing does not merge tips
+    if not placed and not survives(cell_at(e), dir_of(st.variant)) then nxt = nil end   -- a neighbour change never turns the tip around (updateShape)
+    if nxt == nil then
+      release(e, st)
+    elseif nxt ~= st.variant then
+      lce.set_block(e.level, e.x, e.y, e.z, K, nxt)
+    end
+  end
+  ctx.on("BlockTick", function(e)   -- random tick: a piece with nothing holding it (a fallen spike that landed, or a missed update)
+    if not ctx.live() then return end
+    local st = lce.block_state(e.level, e.x, e.y, e.z)
+    if not st or st.key ~= K then return end
+    if not survives(cell_at(e), dir_of(st.variant)) then
+      if dir_of(st.variant) == 2 and cell_at(e)(0, -1, 0) == nil then release(e, st) else break_piece(e) end
+      return
+    end
+    if dir_of(st.variant) ~= 2 then return end
+    local function get(dx, dy, dz)
+      local x, y, z = e.x + dx, e.y + dy, e.z + dz
+      if y < 0 or y > 255 then return "solid" end
+      local s2 = lce.block_state(e.level, x, y, z)
+      if s2 then return s2.key == K and s2.variant or s2.key == "backport:sulfur" and "sulfur" or "solid" end
+      local v = lce.get_block(e.level, x, y, z)
+      local id = v and v & 0xfff or 0
+      if id == 0 then return "air" end
+      if id == 8 or id == 9 then return (v >> 12) == 0 and "water_source" or "water" end
+      if id == 10 or id == 11 then return "lava" end
+      return def.sturdy(id) and "solid" or "plant"
+    end
+    local plan = def.plan_growth(get, math.random(), math.random())
+    if not plan then return end
+    for _, c in ipairs(plan) do lce.set_block(e.level, e.x + c[1], e.y + c[2], e.z + c[3], K, c[4]) end
+    for dy = -12, 12 do   -- the pieces around the new tip re-thicken
+      local s2 = lce.block_state(e.level, e.x, e.y + dy, e.z)
+      if s2 and s2.key == K then update({level = e.level, x = e.x, y = e.y + dy, z = e.z}) end
+    end
+  end)
+  ctx.on("BlockPlace", function(e) if ctx.live() then update(e, true) end end)
+  ctx.on("BlockNeighbor", function(e) if ctx.live() then update(e) end end)
+end
+
+return def

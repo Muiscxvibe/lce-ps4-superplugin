@@ -1,0 +1,1226 @@
+{
+ "c01.calibrated_sculk_sensor_1_20": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua (frequency filter); registered by the mod (host Lua dump): 68 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c01.chiseled_bookshelf_1_20": [
+  "built",
+  "code in scripts/updates/trails_tales/chiseled_bookshelf.lua (six slots, comparator); registered by the mod (host Lua dump): 16 blocks, 1 recipes; tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: a hopper or dispenser reaching the books. the six slot rectangles of the north front (x0, y0, x1, y1 in 1/16, uv) as template_chiseled_bookshelf_slot_*"
+ ],
+ "c01.copper_bulb": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_bulb.lua (toggle on a rising edge, light by stage); registered by the mod (host Lua dump): 32 blocks, 12 recipes; tests/test_backport.lua, tests/test_copper_bulb.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.copper_chest": [
+  "built",
+  "code in scripts/updates/copper_age/copper_chest.lua (27 slots, oxidation, waxing); registered by the mod (host Lua dump): 8 blocks, 1 items, 6 recipes; tests/test_blocks_b.lua, tests/test_copper_chest_swap.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.copper_door": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_door.lua (oxidation and waxing); registered by the mod (host Lua dump): 8 blocks, 8 items, 5 recipes; tests/test_blocks_b.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waterlogging.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.copper_golem_statue": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem_statue.lua (poses, comparator); registered by the mod (host Lua dump): 8 blocks, 4 recipes; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.copper_grate": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_grate.lua (oxidation and waxing); registered by the mod (host Lua dump): 8 blocks, 8 recipes; tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waterlogging.lua, tests/test_copper_weathering.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.copper_trapdoor": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_trapdoor.lua (oxidation and waxing); registered by the mod (host Lua dump): 8 blocks, 5 recipes; tests/test_blocks_b.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.crafter": [
+  "built",
+  "code in scripts/updates/tricky_trials/crafter.lua (automated crafting, disabled slots, comparator); registered by the mod (host Lua dump): 1 blocks, 1 items, 2 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the crafting animation block state. env: get(x,y,z,slot) -> {item,aux,count}; set(x,y,z,slot,item,aux,count); add(x,y,z,item,aux,count) -> how many did not"
+ ],
+ "c01.creaking_heart": [
+  "built",
+  "code in scripts/updates/garden_awakens/creaking_heart.lua, scripts/lib/creaking_link.lua (dormant / awake, comparator by distance); registered by the mod (host Lua dump): 6 blocks; tests/test_backport.lua, tests/test_natural_tree_templates.lua, tests/test_tree_boundaries.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the particles and sounds, waterlogged resin from spreading into a water source. When the host exposes `lce:surface_structure`, new pale gardens grow the baked Java pale-oak sample; only its natural t"
+ ],
+ "c01.decorated_pot_1_20_3": [
+  "built",
+  "code in scripts/updates/trails_tales/decorated_pot.lua (storage, comparator, sherds); registered by the mod (host Lua dump): 3 blocks, 25 recipes; tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua, tests/test_pot_storage.lua, tests/test_pottery.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the wobble animation (needs a per-position block animation), waterlogging, the rotation of the neck / rim pictures with the pot's facing, silencing the stock break sound when the shatter sound plays. Java's model (DecoratedPotRenderer"
+ ],
+ "c01.dried_ghast": [
+  "built",
+  "code in scripts/updates/chase_the_skies/dried_ghast.lua (four hydration stages); registered by the mod (host Lua dump): 4 blocks; tests/test_creative_catalog_tabs.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's 3 x 3 x 3 box shape with a face (a full cube with a drawn face), the bubble / smoke particles and sounds, the waterlog state of its own."
+ ],
+ "c01.honey_block_1_15": [
+  "built",
+  "code in scripts/updates/buzzy_bees/honey.lua (sticky, slide, fall damage (PARITY.md Bees)); registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_structure_loot.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.lightning_rod_1_17": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/lightning_rod.lua (strike redirect, power, oxidation, waxing); registered by the mod (host Lua dump): 16 blocks, 5 recipes; tests/test_backport.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.oxidized_lightning_rods": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/lightning_rod.lua (oxidation stages and waxed forms); registered by the mod (host Lua dump): 4 blocks, 1 recipes; tests/test_backport.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.potent_sulfur": [
+  "built",
+  "code in scripts/updates/chaos_cubed/potent_sulfur.lua (geysers); registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: Java's line-of-sight test for the gas and the exact AABB of the nausea range, the exact plume particle shapes. pure rules (the tests run them on plain values) above: \"water_source\" | other; below: \"lava_source\" | \"lava\" | \"magma\" "
+ ],
+ "c01.sculk_sensor_1_19": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua, scripts/lib/vibrations.lua (vibrations, comparator, wool occlusion); registered by the mod (host Lua dump): 17 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c01.shelf": [
+  "built",
+  "code in scripts/updates/copper_age/shelves.lua, scripts/lib/shelf_rules.lua (13 woods, hotbar swap); registered by the mod (host Lua dump): 39 blocks, 13 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "c01.target_block_1_16": [
+  "built",
+  "code in scripts/updates/nether/target.lua (arrow and trident hits, 16 power states); registered by the mod (host Lua dump): 16 blocks, 1 recipes; tests/test_armor_trim_screen.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_chest_boat_screen.lua, tests/test_copper_aliases.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_weathering.lua, tests/test_golem_brain.lua, tests/test_leafdecay.lua, tests/test_piglin.lua, tests/test_pottery.lua, tests/test_sapling_java_parity.lua, tests/test_smithing.lua, tests/test_spears.lua, tests/test_sulfur_cube.lua, tests/test_tree_boundaries.lua, tests/test_zombified_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c01.wool_stairs_and_slabs": [
+  "built",
+  "code in scripts/updates/wilderness_bound/wool_concrete_steps.lua (16 colours); registered by the mod (host Lua dump): 48 blocks, 32 recipes; tests/test_backport.lua, tests/test_sculk_resonance.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c03.bee_nest": [
+  "built",
+  "code in scripts/updates/buzzy_bees/beehive.lua (honey level); registered by the mod (host Lua dump): 6 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c03.beehive": [
+  "built",
+  "code in scripts/updates/buzzy_bees/beehive.lua (honey level); registered by the mod (host Lua dump): 6 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c03.calibrated_sculk_sensor": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua (the frequency); registered by the mod (host Lua dump): 68 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c03.chiseled_bookshelf": [
+  "built",
+  "code in scripts/updates/trails_tales/chiseled_bookshelf.lua (last slot used); registered by the mod (host Lua dump): 16 blocks, 1 recipes; tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: a hopper or dispenser reaching the books. the six slot rectangles of the north front (x0, y0, x1, y1 in 1/16, uv) as template_chiseled_bookshelf_slot_*"
+ ],
+ "c03.copper_bulb": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_bulb.lua (15 when lit); registered by the mod (host Lua dump): 32 blocks, 12 recipes; tests/test_backport.lua, tests/test_copper_bulb.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c03.copper_chest": [
+  "built",
+  "code in scripts/updates/copper_age/copper_chest.lua (container formula); registered by the mod (host Lua dump): 8 blocks, 1 items, 6 recipes; tests/test_blocks_b.lua, tests/test_copper_chest_swap.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c03.copper_golem_statue": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem_statue.lua (1 to 4 by pose); registered by the mod (host Lua dump): 8 blocks, 4 recipes; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c03.crafter": [
+  "built",
+  "code in scripts/updates/tricky_trials/crafter.lua (filled plus disabled slots); registered by the mod (host Lua dump): 1 blocks, 1 items, 2 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the crafting animation block state. env: get(x,y,z,slot) -> {item,aux,count}; set(x,y,z,slot,item,aux,count); add(x,y,z,item,aux,count) -> how many did not"
+ ],
+ "c03.creaking_heart": [
+  "built",
+  "code in scripts/updates/garden_awakens/creaking_heart.lua (distance); registered by the mod (host Lua dump): 6 blocks; tests/test_backport.lua, tests/test_natural_tree_templates.lua, tests/test_tree_boundaries.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the particles and sounds, waterlogged resin from spreading into a water source. When the host exposes `lce:surface_structure`, new pale gardens grow the baked Java pale-oak sample; only its natural t"
+ ],
+ "c03.decorated_pot": [
+  "built",
+  "code in scripts/updates/trails_tales/decorated_pot.lua (container formula); registered by the mod (host Lua dump): 3 blocks, 25 recipes; tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua, tests/test_pot_storage.lua, tests/test_pottery.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the wobble animation (needs a per-position block animation), waterlogging, the rotation of the neck / rim pictures with the pot's facing, silencing the stock break sound when the shatter sound plays. Java's model (DecoratedPotRenderer"
+ ],
+ "c03.powder_snow_cauldron": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/powder_snow_cauldron.lua (level); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_powder_cauldron.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: lowering a level with a burning entity, banners or armour cleaning (not part of the powder snow map). the model: walls (open top), floor, four legs, and the content plane at (6 + 3 * level) / 16 Java 26"
+ ],
+ "c03.respawn_anchor": [
+  "built",
+  "code in scripts/updates/nether/respawn_anchor.lua (0, 3, 7, 11, 15); registered by the mod (host Lua dump): 5 blocks, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's second-hand glowstone rule, the exact collision-box test of DismountHelper, the world-spawn fallback when the anchor was destroyed (the player is brought back to the Overworld with a chat line instead), the portal the route may make in the Net"
+ ],
+ "c03.sculk_sensor": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua (the frequency); registered by the mod (host Lua dump): 17 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c04.collect_honey_bottles": [
+  "built",
+  "code in scripts/updates/buzzy_bees/dispenser_hive.lua (beehive); no registered key to count; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.collect_powder_snow": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/powder_snow.lua (bucket); registered by the mod (host Lua dump): 2 blocks, 1 items; tests/test_backport.lua, tests/test_environment_damage_lifecycle.lua, tests/test_powder_cauldron.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: mobs that walk on powder snow (rabbit, fox ."
+ ],
+ "c04.collect_water_bottles": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/dispenser_water_bottle.lua (cauldron); no registered key to count; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.convert_dirt_into_mud_using_water_bottles": [
+  "built",
+  "code in scripts/updates/wild/dispenser_mud.lua, scripts/updates/wild/hand_mud.lua (water bottle on dirt); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_mangrove_propagule.lua, tests/test_trail_ruins.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.equip_chests_onto_compatible_animals": [
+  "built",
+  "code in scripts/updates/vp_leftovers/dispenser_horse.lua (donkeys, mules, llamas); no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_chest_boat_screen.lua, tests/test_copper_chest_swap.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_golem_brain.lua, tests/test_mobs.lua, tests/test_zombie_horseman.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.equip_horse_armour": [
+  "built",
+  "code in scripts/updates/vp_leftovers/dispenser_horse.lua (horse armour); no registered key to count; tests/test_backport.lua, tests/test_mobs.lua, tests/test_zombie_horseman.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.equip_llama_carpets": [
+  "built",
+  "code in scripts/updates/vp_leftovers/dispenser_horse.lua (llama carpets); no registered key to count; tests/test_backport.lua, tests/test_mobs.lua, tests/test_zombie_horseman.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.equip_saddles_onto_supported_mobs": [
+  "built",
+  "code in scripts/updates/vp_leftovers/dispenser_saddle.lua (horses, pigs); no registered key to count; tests/test_backport.lua, tests/test_farm_variants.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.harvest_honeycombs_using_shears": [
+  "built",
+  "code in scripts/updates/buzzy_bees/dispenser_hive.lua (beehive); no registered key to count; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c04.place_powder_snow": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/powder_snow.lua (bucket); registered by the mod (host Lua dump): 2 blocks, 1 items; tests/test_backport.lua, tests/test_environment_damage_lifecycle.lua, tests/test_powder_cauldron.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: mobs that walk on powder snow (rabbit, fox ."
+ ],
+ "c04.wax_copper_blocks": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper_waxing.lua (honeycomb); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the wax-on / wax-off particles and sounds; the stonecutter (no stonecutting recipe kind in the SDK). Pure: the state a honeycomb / an axe turns (key, data) into, or nil"
+ ],
+ "c06.calibrated_sensor_filtering": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua (frequency filter); registered by the mod (host Lua dump): 68 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c06.distance_based_signal_strength": [
+  "built",
+  "code in scripts/lib/vibrations.lua (max(1, 15 - floor(...))); no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.game_event_registry": [
+  "built",
+  "code in scripts/lib/vibrations.lua (FREQ table); no registered key to count; tests/test_backport.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.sculk_catalyst_spreading": [
+  "built",
+  "code in scripts/updates/wild/sculk_growth.lua (xp spreading); registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.sculk_sensor_activation_phase": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua (active phase); no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c06.sculk_sensor_cooldown": [
+  "built",
+  "code in scripts/updates/wild/sculk_sensor.lua (cooldown phase); no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the tendril sounds and particles, a sensor is only known to the system once it is placed or random-ticks after a load (a minute or so), vibrations in flight are lost on unload, waterlogging. Java's block/sculk_sensor"
+ ],
+ "c06.sculk_shrieker_interactions": [
+  "built",
+  "code in scripts/updates/wild/sculk.lua (shrieking, summon); registered by the mod (host Lua dump): 4 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.vibration_frequencies_1_15": [
+  "built",
+  "code in scripts/lib/vibrations.lua (FREQ table); no registered key to count; tests/test_backport.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.vibration_propagation_speed": [
+  "built",
+  "code in scripts/lib/vibrations.lua (floor(distance) ticks); no registered key to count; tests/test_backport.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.warden_vibration_detection": [
+  "built",
+  "code in scripts/updates/wild/warden.lua (hearing, anger); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c06.wool_vibration_blocking": [
+  "built",
+  "code in scripts/lib/vibrations.lua (ray sampled every block); no registered key to count; tests/test_backport.lua, tests/test_sculk_resonance.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.allay": [
+  "built",
+  "code in scripts/updates/wild/allay.lua (item collecting); registered by the mod (host Lua dump): 1 mobs; tests/test_allay_collect.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.armadillo": [
+  "built",
+  "code in scripts/updates/armored_paws/armadillo.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_brushing.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.axolotl": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/axolotl.lua (five skins); registered by the mod (host Lua dump): 1 mobs; tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.bee": [
+  "built",
+  "code in scripts/updates/buzzy_bees/bee.lua (Java model, goals); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_contact_damage.lua, tests/test_copper_names.lua, tests/test_structure_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.bogged": [
+  "built",
+  "code in scripts/updates/tricky_trials/bogged.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.breeze": [
+  "built",
+  "code in scripts/updates/tricky_trials/breeze.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.camel": [
+  "built",
+  "code in scripts/updates/trails_tales/camel.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_allay_collect.lua, tests/test_backport.lua, tests/test_mobs.lua, tests/test_spears.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.camel_husk": [
+  "built",
+  "code in scripts/updates/mounts_of_mayhem/camel_husk.lua (jockey roll; no steering); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.copper_golem": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the item shown in the golem's hand (the game has no hand model for a mod mob), the antenna item, shearing, the empty-hand item throw and the lightning scrape. Pure rules (tests) ------------------------------------------------------------------------"
+ ],
+ "c07.creaking": [
+  "built",
+  "code in scripts/updates/garden_awakens/creaking.lua; registered by the mod (host Lua dump): 1 mobs; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_natural_tree_templates.lua, tests/test_tree_boundaries.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the hurt / twitch particles, sniffing a player stuck in it, pathing around lit blocks. Spawn egg and Creative only"
+ ],
+ "c07.frog": [
+  "built",
+  "code in scripts/updates/wild/frog.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_frogspawn.lua, tests/test_mobs.lua, tests/test_tadpole_age.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.glow_squid": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/glow_squid.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.goat": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/goat.lua (horn); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.happy_ghast": [
+  "built",
+  "code in scripts/updates/chase_the_skies/happy_ghast.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_creative_catalog_tabs.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.hoglin": [
+  "built",
+  "code in scripts/updates/nether/hoglin.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_mobs.lua, tests/test_piglin.lua, tests/test_zombified_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.nautilus": [
+  "built",
+  "code in scripts/updates/mounts_of_mayhem/nautilus.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.parched": [
+  "built",
+  "code in scripts/updates/mounts_of_mayhem/parched.lua (weakness arrows; skeleton model); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.piglin": [
+  "built",
+  "code in scripts/updates/nether/piglin.lua (bartering, gold armour); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_mobs.lua, tests/test_piglin.lua, tests/test_zombified_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.sniffer": [
+  "built",
+  "code in scripts/updates/trails_tales/sniffer.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_brushing.lua, tests/test_creative_catalog_tabs.lua, tests/test_mobs.lua, tests/test_sniffer_egg.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.strider": [
+  "built",
+  "code in scripts/updates/nether/strider.lua (lava float script; no fungus on a stick); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_strider_use.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.sulfur_cube": [
+  "built",
+  "code in scripts/updates/chaos_cubed/sulfur_cube.lua (pig-class base, hop by script; archetypes from the jar); registered by the mod (host Lua dump): 1 mobs; tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.tadpole": [
+  "built",
+  "code in scripts/updates/wild/tadpole.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_frogspawn.lua, tests/test_mobs.lua, tests/test_tadpole_age.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.warden": [
+  "built",
+  "code in scripts/updates/wild/warden.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.zoglin": [
+  "built",
+  "code in scripts/updates/nether/hoglin.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_mobs.lua, tests/test_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c07.zombie_nautilus": [
+  "built",
+  "code in scripts/updates/mounts_of_mayhem/nautilus.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_15_buzzy_bees.bee_nests_and_beehives": [
+  "built",
+  "code in scripts/updates/buzzy_bees/beehive.lua (honey levels 0..5); registered by the mod (host Lua dump): 12 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_15_buzzy_bees.honey_bottles_and_honeycomb_blocks": [
+  "built",
+  "code in scripts/updates/buzzy_bees/honey.lua, scripts/updates/buzzy_bees/honeycomb.lua; registered by the mod (host Lua dump): 1 blocks, 1 items, 3 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_structure_loot.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_15_buzzy_bees.honey_harvesting": [
+  "built",
+  "code in scripts/updates/buzzy_bees/beehive.lua (bottle on a full hive); registered by the mod (host Lua dump): 5 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_15_buzzy_bees.honeycomb_harvesting": [
+  "built",
+  "code in scripts/updates/buzzy_bees/beehive.lua, scripts/updates/buzzy_bees/honeycomb.lua (shears on a full hive); registered by the mod (host Lua dump): 1 blocks, 1 items, 9 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_16_nether_update.ancient_debris_and_netherite": [
+  "built",
+  "code in scripts/updates/nether/netherite_materials.lua, scripts/updates/nether/netherite_block.lua; registered by the mod (host Lua dump): 2 blocks, 13 items, 4 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_spears.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: netherite items surviving lava and fire (FEATURES.md, engine work)"
+ ],
+ "c08.1_16_nether_update.crimson_and_warped_fungi": [
+  "built",
+  "code in scripts/updates/nether/nether_fungi.lua; registered by the mod (host Lua dump): 2 blocks, 1 items, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_16_nether_update.crying_obsidian": [
+  "built",
+  "code in scripts/updates/nether/crying_obsidian.lua; registered by the mod (host Lua dump): 1 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_16_nether_update.piglin_bartering": [
+  "built",
+  "code in scripts/updates/nether/piglin.lua (barter table); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_mobs.lua, tests/test_piglin.lua, tests/test_zombified_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_16_nether_update.respawn_anchors": [
+  "built",
+  "code in scripts/updates/nether/respawn_anchor.lua; registered by the mod (host Lua dump): 5 blocks, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's second-hand glowstone rule, the exact collision-box test of DismountHelper, the world-spawn fallback when the anchor was destroyed (the player is brought back to the Overworld with a chat line instead), the portal the route may make in the Net"
+ ],
+ "c08.1_16_nether_update.soul_fire": [
+  "built",
+  "code in scripts/updates/nether/soul_fire_torch.lua; registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_creative_catalog_tabs.lua, tests/test_environment_damage_lifecycle.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the stock fire shape (the soul fire is a cross-shaped plant block drawn with the first frame of Java's animated picture), the fire sound, soul fire from lightning or from burning a block, Fire Aspect lighting it. Java draws the floor and the four sid"
+ ],
+ "c08.1_16_nether_update.soul_soil": [
+  "built",
+  "code in scripts/updates/nether/soul_fire_torch.lua; registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_creative_catalog_tabs.lua, tests/test_environment_damage_lifecycle.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the stock fire shape (the soul fire is a cross-shaped plant block drawn with the first frame of Java's animated picture), the fire sound, soul fire from lightning or from burning a block, Fire Aspect lighting it. Java draws the floor and the four sid"
+ ],
+ "c08.1_17_caves_cliffs.amethyst_growth": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/amethyst_clusters.lua; registered by the mod (host Lua dump): 4 blocks; tests/test_allay_collect.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_17_caves_cliffs.azalea_growth": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/azalea.lua; registered by the mod (host Lua dump): 6 blocks; tests/test_backport.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_17_caves_cliffs.big_dripleaf_pressure_detection_and_redstone_locking": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/dripleaf.lua; registered by the mod (host Lua dump): 5 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's own sound names (the tilt clicks are the stock trapdoor level events 1007 / 1013). A redstone signal on a tilted leaf rights it at once, as Java"
+ ],
+ "c08.1_17_caves_cliffs.budding_amethyst": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/amethyst_budding.lua (BuddingAmethystBlock.randomTick); registered by the mod (host Lua dump): 1 blocks; tests/test_allay_collect.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_17_caves_cliffs.copper_ore_and_raw_copper": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper.lua, scripts/updates/caves_cliffs_1/raw_metals.lua; registered by the mod (host Lua dump): 3 blocks, 1 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_17_caves_cliffs.copper_oxidation": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper_oxidation.lua, scripts/lib/weathering.lua; no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_lanterns.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: scrape particles. Lightning takes the oxidation back (lib/weathering"
+ ],
+ "c08.1_17_caves_cliffs.copper_waxing": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper_waxing.lua; registered by the mod (host Lua dump): 69 blocks, 4 items, 4 mobs, 80 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the wax-on / wax-off particles and sounds; the stonecutter (no stonecutting recipe kind in the SDK). Pure: the state a honeycomb / an axe turns (key, data) into, or nil"
+ ],
+ "c08.1_17_caves_cliffs.glow_berry_growth": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/cave_vines.lua; registered by the mod (host Lua dump): 4 blocks, 1 items; tests/test_backport.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: bone meal adding berries, Java's generation of cave vines in lush caves."
+ ],
+ "c08.1_17_caves_cliffs.moss_spreading": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/moss_bonemeal.lua, scripts/updates/caves_cliffs_1/moss.lua (bone meal vegetation patch); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_mangrove_propagule.lua, tests/test_sniffer_egg.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_17_caves_cliffs.pointed_dripstone_growth": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/pointed_dripstone.lua (PointedDripstoneBlock.randomTick); registered by the mod (host Lua dump): 1 blocks; tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the random horizontal offset Java gives it (the game has no per-position model offset), lava into cauldrons (no lava cauldron in 1.95), a stalagmite tip doubling fall damage (a block cannot change its fall factor by state; no damage-amount hook), the"
+ ],
+ "c08.1_19_the_wild_update.allay_duplication": [
+  "built",
+  "code in scripts/updates/wild/allay.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_allay_collect.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_19_the_wild_update.frog_breeding": [
+  "built",
+  "code in scripts/updates/wild/frogspawn.lua, scripts/updates/wild/frog.lua; registered by the mod (host Lua dump): 1 blocks, 1 mobs; tests/test_frogspawn.lua, tests/test_mobs.lua, tests/test_tadpole_age.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_19_the_wild_update.froglight_production": [
+  "built",
+  "code in scripts/updates/wild/froglights.lua; registered by the mod (host Lua dump): 3 blocks; tests/test_frogspawn.lua, tests/test_mobs.lua, tests/test_tadpole_age.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_19_the_wild_update.mangrove_propagule_growth": [
+  "built",
+  "code in scripts/updates/wild/mangrove_propagule.lua; registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_19_the_wild_update.renewable_mud": [
+  "built",
+  "code in scripts/updates/wild/hand_mud.lua, scripts/updates/wild/dispenser_mud.lua (water bottle on dirt); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_mangrove_propagule.lua, tests/test_trail_ruins.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_19_the_wild_update.sculk_spreading": [
+  "built",
+  "code in scripts/updates/wild/sculk_growth.lua; registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_20_trails_tales.bamboo_wood_processing": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua; registered by the mod (host Lua dump): 21 blocks, 3 items, 17 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_20_trails_tales.pitcher_plant_growth": [
+  "built",
+  "code in scripts/updates/trails_tales/pitcher_plant.lua (four crop stages); registered by the mod (host Lua dump): 6 blocks, 1 items; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_20_trails_tales.sniffer_seed_production": [
+  "built",
+  "code in scripts/updates/trails_tales/sniffer.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_brushing.lua, tests/test_creative_catalog_tabs.lua, tests/test_mobs.lua, tests/test_sniffer_egg.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_20_trails_tales.torchflower_growth": [
+  "built",
+  "code in scripts/updates/trails_tales/torchflower.lua (two crop stages); registered by the mod (host Lua dump): 3 blocks, 1 items; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_21_4_through_26_3.copper_golem_sorting": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem.lua, scripts/lib/golem_brain.lua; registered by the mod (host Lua dump): 8 mobs; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the item shown in the golem's hand (the game has no hand model for a mod mob), the antenna item, shearing, the empty-hand item throw and the lightning scrape. Pure rules (tests) ------------------------------------------------------------------------"
+ ],
+ "c08.1_21_4_through_26_3.creaking_mechanics": [
+  "built",
+  "code in scripts/updates/garden_awakens/creaking.lua, scripts/updates/garden_awakens/creaking_heart.lua; registered by the mod (host Lua dump): 6 blocks, 1 mobs; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_natural_tree_templates.lua, tests/test_tree_boundaries.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the hurt / twitch particles, sniffing a player stuck in it, pathing around lit blocks. Spawn egg and Creative only | Not here: the particles and sounds, waterlogged resin from spreading into a water source. When the host exposes `lce:surface_structure`, new pale gardens grow the baked Java pale-oak sample; only its natural t"
+ ],
+ "c08.1_21_4_through_26_3.dried_ghast_hydration": [
+  "built",
+  "code in scripts/updates/chase_the_skies/dried_ghast.lua; registered by the mod (host Lua dump): 4 blocks; tests/test_creative_catalog_tabs.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's 3 x 3 x 3 box shape with a face (a full cube with a drawn face), the bubble / smoke particles and sounds, the waterlog state of its own."
+ ],
+ "c08.1_21_4_through_26_3.eyeblossom_state_changes": [
+  "built",
+  "code in scripts/updates/garden_awakens/eyeblossoms.lua; registered by the mod (host Lua dump): 2 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the creaking heart's pale garden, the open one's effect on a nearby creaking and its suspicious-stew effect."
+ ],
+ "c08.1_21_4_through_26_3.leaf_litter_production": [
+  "built",
+  "code in scripts/updates/spring_to_life/leaf_litter.lua; registered by the mod (host Lua dump): 4 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_21_4_through_26_3.red_shrub_propagation": [
+  "built",
+  "code in scripts/updates/wilderness_bound/red_shrub.lua; registered by the mod (host Lua dump): 1 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_21_4_through_26_3.resin_production": [
+  "built",
+  "code in scripts/updates/garden_awakens/resin.lua, scripts/updates/garden_awakens/resin_clump.lua; registered by the mod (host Lua dump): 10 blocks, 2 items, 7 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_21_4_through_26_3.shelf_mushroom_growth": [
+  "built",
+  "code in scripts/updates/wilderness_bound/shelf_mushroom.lua; registered by the mod (host Lua dump): 8 blocks; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's bounce when an entity lands on it, bone meal, the rabbit stew recipe. the cell the wall is in, for a block facing f (north: the wall is south of the cell)"
+ ],
+ "c08.1_21_4_through_26_3.sulfur_geysers": [
+  "built",
+  "code in scripts/updates/chaos_cubed/potent_sulfur.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: Java's line-of-sight test for the gas and the exact AABB of the nausea range, the exact plume particle shapes. pure rules (the tests run them on plain values) above: \"water_source\" | other; below: \"lava_source\" | \"lava\" | \"magma\" "
+ ],
+ "c08.1_21_4_through_26_3.sulfur_spike_growth": [
+  "built",
+  "code in scripts/updates/chaos_cubed/sulfur_spike.lua; registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the random horizontal offset, the stalagmite fall-damage doubling. shapes (1/16) per thickness / direction (PointedDripstoneBlock static shapes)"
+ ],
+ "c08.1_21_4_through_26_3.wildflower_production": [
+  "built",
+  "code in scripts/updates/spring_to_life/wildflowers.lua; registered by the mod (host Lua dump): 4 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_21_tricky_trials.automated_crafting": [
+  "built",
+  "code in scripts/updates/tricky_trials/crafter.lua; registered by the mod (host Lua dump): 1 blocks, 1 items, 2 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the crafting animation block state. env: get(x,y,z,slot) -> {item,aux,count}; set(x,y,z,slot,item,aux,count); add(x,y,z,item,aux,count) -> how many did not"
+ ],
+ "c08.1_21_tricky_trials.ominous_trial_spawners": [
+  "built",
+  "code in scripts/updates/tricky_trials/trial_chamber.lua; registered by the mod (host Lua dump): 6 blocks; tests/test_backport.lua, tests/test_structure_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c08.1_21_tricky_trials.trial_spawners": [
+  "built",
+  "code in scripts/updates/tricky_trials/trial_chamber.lua; registered by the mod (host Lua dump): 12 blocks; tests/test_backport.lua, tests/test_copper_chest_swap.lua, tests/test_creative_catalog_tabs.lua, tests/test_structure_loot.lua, tests/test_vault_timing.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.bamboo": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua; registered by the mod (host Lua dump): 21 blocks, 3 items, 17 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.cherry": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua; registered by the mod (host Lua dump): 23 blocks, 3 items, 16 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.crimson": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua (Crimson and warped share the code); registered by the mod (host Lua dump): 45 blocks, 7 items, 33 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.mangrove": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua; registered by the mod (host Lua dump): 24 blocks, 3 items, 16 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.pale_oak": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua; registered by the mod (host Lua dump): 23 blocks, 3 items, 16 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.poplar": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua; registered by the mod (host Lua dump): 21 blocks, 3 items, 16 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c09.warped": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 23 blocks, 4 items, 17 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.all_applicable_oxidation_stages": [
+  "built",
+  "code in scripts/lib/copper.lua, scripts/lib/weathering.lua; registered by the mod (host Lua dump): 16 blocks, 1 items, 1 mobs, 4 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_lanterns.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.all_applicable_waxed_variants": [
+  "built",
+  "code in scripts/lib/copper.lua, scripts/updates/caves_cliffs_1/copper_waxing.lua; registered by the mod (host Lua dump): 69 blocks, 4 items, 4 mobs, 80 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the wax-on / wax-off particles and sounds; the stonecutter (no stonecutting recipe kind in the SDK). Pure: the state a honeycomb / an axe turns (key, data) into, or nil"
+ ],
+ "c10.axe_scraping": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper_oxidation.lua; no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_pottery.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: scrape particles. Lightning takes the oxidation back (lib/weathering"
+ ],
+ "c10.chiseled_copper": [
+  "built",
+  "code in scripts/updates/tricky_trials/chiseled_copper.lua (a data value of the copper block); registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_blocks": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper.lua (4 stages, waxed); registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_bulbs": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_bulb.lua; registered by the mod (host Lua dump): 32 blocks, 12 recipes; tests/test_backport.lua, tests/test_copper_bulb.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_chests": [
+  "built",
+  "code in scripts/updates/copper_age/copper_chest.lua; registered by the mod (host Lua dump): 8 blocks, 1 items, 6 recipes; tests/test_blocks_b.lua, tests/test_copper_chest_swap.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_doors": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_door.lua; registered by the mod (host Lua dump): 8 blocks, 8 items, 5 recipes; tests/test_blocks_b.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waterlogging.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_golem_statues": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem_statue.lua; registered by the mod (host Lua dump): 8 blocks, 4 recipes; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_golems": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem.lua; registered by the mod (host Lua dump): 8 mobs; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the item shown in the golem's hand (the game has no hand model for a mod mob), the antenna item, shearing, the empty-hand item throw and the lightning scrape. Pure rules (tests) ------------------------------------------------------------------------"
+ ],
+ "c10.copper_grates": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_grate.lua; registered by the mod (host Lua dump): 8 blocks, 8 recipes; tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waterlogging.lua, tests/test_copper_weathering.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_ingots": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper.lua; registered by the mod (host Lua dump): 1 items; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_nuggets": [
+  "built",
+  "code in scripts/updates/copper_age/copper_nugget.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_lanterns.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the spear, copper horse and nautilus armour (not in 1.95) and the blast furnace row"
+ ],
+ "c10.copper_ore": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper.lua; registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.copper_trapdoors": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_trapdoor.lua; registered by the mod (host Lua dump): 8 blocks, 5 recipes; tests/test_blocks_b.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.cut_copper": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper.lua (a data value of the copper block); registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.cut_copper_slabs": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/cut_copper_steps.lua; registered by the mod (host Lua dump): 8 blocks, 12 recipes; tests/test_backport.lua, tests/test_copper_aliases.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waxing_interactions.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.cut_copper_stairs": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/cut_copper_steps.lua; registered by the mod (host Lua dump): 16 blocks, 12 recipes; tests/test_backport.lua, tests/test_copper_aliases.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waxing_interactions.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.deepslate_copper_ore": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/deepslate_ores.lua (a block only: no deepslate layer in the world yet); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: redstone ore glowing when touched. Not generated: 1"
+ ],
+ "c10.honeycomb_waxing": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/copper_waxing.lua; no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the wax-on / wax-off particles and sounds; the stonecutter (no stonecutting recipe kind in the SDK). Pure: the state a honeycomb / an axe turns (key, data) into, or nil"
+ ],
+ "c10.lightning_rods": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/lightning_rod.lua; registered by the mod (host Lua dump): 16 blocks, 5 recipes; tests/test_backport.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.neighbor_dependent_oxidation": [
+  "built",
+  "code in scripts/lib/weathering.lua (ChangeOverTimeBlock neighbour rule); no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_lanterns.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.random_oxidation_ticking": [
+  "built",
+  "code in scripts/lib/weathering.lua, scripts/updates/caves_cliffs_1/copper_oxidation.lua (random tick with Java odds); no registered key to count; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_lanterns.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: scrape particles. Lightning takes the oxidation back (lib/weathering"
+ ],
+ "c10.raw_copper": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/raw_metals.lua; registered by the mod (host Lua dump): 1 items; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_golem_state.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "c10.raw_copper_blocks": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/raw_copper_block.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_golem_state.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.armored_paws.wolf_armour_durability_dyeing_cracks_worn_layer_no_0_2_inflation_dye_r": [
+  "built",
+  "code in scripts/updates/armored_paws/wolf_armor.lua; registered by the mod (host Lua dump): 1 items, 2 recipes; tests/test_backport.lua, tests/test_wolf_spawn.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.armored_paws.wolf_variants_the_nine_skins_by_biome_wild_tame_and_angry_pictures_thr": [
+  "built",
+  "code in scripts/updates/armored_paws/wolf_variants.lua (biome rules, hook; stand-in pictures); registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_wolf_spawn.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.buzzy_bees.bee_nest_tree_worldgen_and_beehive_honey_level_bees_stored_inside": [
+  "built",
+  "code in scripts/updates/buzzy_bees/beehive.lua (honey levels; no tree worldgen); registered by the mod (host Lua dump): 12 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.buzzy_bees.bee_pollination_anger_sting_hive_return": [
+  "built",
+  "code in scripts/updates/buzzy_bees/bee.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_contact_damage.lua, tests/test_copper_names.lua, tests/test_structure_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.buzzy_bees.honey_block_slows_no_jump_slides_sticks_to_pistons": [
+  "built",
+  "code in scripts/updates/buzzy_bees/honey.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_structure_loot.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.buzzy_bees.honeycomb_block": [
+  "built",
+  "code in scripts/updates/buzzy_bees/honeycomb.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.buzzy_bees.honeycomb_honey_bottle_food_cures_poison": [
+  "built",
+  "code in scripts/updates/buzzy_bees/honey.lua, scripts/updates/buzzy_bees/honeycomb.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_structure_loot.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.caves_cliffs_1.azalea_flowering_azalea_hanging_roots_spore_blossom_glow_lichen": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/azalea.lua, scripts/updates/caves_cliffs_1/hanging_plants.lua, scripts/updates/caves_cliffs_1/glow_lichen.lua; registered by the mod (host Lua dump): 12 blocks, 1 items; tests/test_backport.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.caves_cliffs_1.big_and_small_dripleaf": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/dripleaf.lua; registered by the mod (host Lua dump): 7 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's own sound names (the tilt clicks are the stock trapdoor level events 1007 / 1013). A redstone signal on a tilted leaf rights it at once, as Java"
+ ],
+ "f.caves_cliffs_1.candles_and_candle_cakes": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/candles.lua, scripts/updates/caves_cliffs_1/candle_cakes.lua; registered by the mod (host Lua dump): 29 blocks, 17 recipes; tests/test_blocks_b.lua, tests/test_candles_water.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: water / arrows putting the candle out (not verified against Java's CandleCakeBlock). Block ids: 1"
+ ],
+ "f.caves_cliffs_1.cauldrons_holding_lava_and_powder_snow": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/powder_snow_cauldron.lua (powder snow only, no lava); registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_powder_cauldron.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: lowering a level with a burning entity, banners or armour cleaning (not part of the powder snow map). the model: walls (open top), floor, four legs, and the content plane at (6 + 3 * level) / 16 Java 26"
+ ],
+ "f.caves_cliffs_1.cave_vines_and_glow_berries_food_light": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/cave_vines.lua; registered by the mod (host Lua dump): 4 blocks, 1 items; tests/test_backport.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: bone meal adding berries, Java's generation of cave vines in lush caves."
+ ],
+ "f.caves_cliffs_1.deepslate_layer_and_deepslate_ores": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/deepslate_ores.lua (ore blocks only: no deepslate layer in the world yet); registered by the mod (host Lua dump): 8 blocks; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: redstone ore glowing when touched. Not generated: 1"
+ ],
+ "f.caves_cliffs_1.light_block": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/light_block.lua (16 levels); registered by the mod (host Lua dump): 32 blocks, 4 items, 11 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_mangrove_tree_fluid.lua, tests/test_registered_contact.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_light_gate.lua, tests/test_sapling_reopen.lua, tests/test_sulfur_cube.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's particle that marks a light block while the player holds one, waterlogging. Java shows a marker where a light block is only while a player holds a light item"
+ ],
+ "f.caves_cliffs_1.moss_block_moss_carpet_rooted_dirt": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/moss.lua, scripts/updates/caves_cliffs_1/moss_carpet.lua; registered by the mod (host Lua dump): 5 blocks, 2 recipes; tests/test_backport.lua, tests/test_mangrove_propagule.lua, tests/test_sniffer_egg.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.caves_cliffs_1.pointed_dripstone_growth_falling_cauldron_filling": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/pointed_dripstone.lua; registered by the mod (host Lua dump): 1 blocks; tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the random horizontal offset Java gives it (the game has no per-position model offset), lava into cauldrons (no lava cauldron in 1.95), a stalagmite tip doubling fall damage (a block cannot change its fall factor by state; no damage-amount hook), the"
+ ],
+ "f.caves_cliffs_1.powder_snow_and_powder_snow_bucket_freezing": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/powder_snow.lua; registered by the mod (host Lua dump): 2 blocks, 1 items; tests/test_backport.lua, tests/test_environment_damage_lifecycle.lua, tests/test_powder_cauldron.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: mobs that walk on powder snow (rabbit, fox ."
+ ],
+ "f.caves_cliffs_1.raw_iron_and_raw_gold_drops_from_stock_ores_lce_harvest_loot_1_4_on_th": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/raw_metals.lua (stock ore rules (lce:harvest_loot 1.4)); registered by the mod (host Lua dump): 2 blocks, 2 items, 4 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_golem_state.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.caves_cliffs_1.spyglass_hold_right_click_zoom_x10_and_the_scope_overlay_on_the_player": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/spyglass.lua (right click toggles; zoom x10 + scope); registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.caves_cliffs_1.tinted_glass_blocks_light": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/tinted_glass.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_candles_water.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.chaos_cubed.cinnabar_and_sulfur_blocks_polished_bricks_chiseled": [
+  "built",
+  "code in scripts/updates/chaos_cubed/cinnabar_sulfur.lua; registered by the mod (host Lua dump): 27 blocks, 1 items, 1 mobs, 25 recipes; tests/test_backport.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.chaos_cubed.cinnabar_and_sulfur_stairs_slabs_walls": [
+  "built",
+  "code in scripts/updates/chaos_cubed/cinnabar_sulfur.lua, scripts/updates/chaos_cubed/cinnabar_sulfur_walls.lua; registered by the mod (host Lua dump): 18 blocks, 18 recipes; tests/test_backport.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.chaos_cubed.potent_sulfur_geysers_noxious_gas_sulfur_spike": [
+  "built",
+  "code in scripts/updates/chaos_cubed/potent_sulfur.lua, scripts/updates/chaos_cubed/sulfur_spike.lua; registered by the mod (host Lua dump): 2 blocks, 1 recipes; tests/test_backport.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: Java's line-of-sight test for the gas and the exact AABB of the nausea range, the exact plume particle shapes. pure rules (the tests run them on plain values) above: \"water_source\" | other; below: \"lava_source\" | \"lava\" | \"magma\"  | Not done: the random horizontal offset, the stalagmite fall-damage doubling. shapes (1/16) per thickness / direction (PointedDripstoneBlock static shapes)"
+ ],
+ "f.chaos_cubed.sulfur_cube_sizes_absorbed_block_archetypes_bucket_java_s_model_and_ar": [
+  "built",
+  "code in scripts/updates/chaos_cubed/sulfur_cube.lua (pig-class base, hop by script); registered by the mod (host Lua dump): 1 mobs; tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.chase_the_skies.happy_ghast_ghastling_dried_ghast_harnesses": [
+  "built",
+  "code in scripts/updates/chase_the_skies/happy_ghast.lua, scripts/updates/chase_the_skies/dried_ghast.lua (no ghastling); registered by the mod (host Lua dump): 4 blocks, 16 items, 1 mobs, 1 recipes; tests/test_creative_catalog_tabs.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's 3 x 3 x 3 box shape with a face (a full cube with a drawn face), the bubble / smoke particles and sounds, the waterlog state of its own."
+ ],
+ "f.copper_age.copper_golem_copper_golem_statue": [
+  "built",
+  "code in scripts/updates/copper_age/copper_golem.lua, scripts/updates/copper_age/copper_golem_statue.lua; registered by the mod (host Lua dump): 8 blocks, 8 mobs, 4 recipes; tests/test_blocks_b.lua, tests/test_copper_golem_state.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: the item shown in the golem's hand (the game has no hand model for a mod mob), the antenna item, shearing, the empty-hand item throw and the lightning scrape. Pure rules (tests) ------------------------------------------------------------------------"
+ ],
+ "f.copper_age.copper_torch_copper_lantern_copper_bars_copper_chain": [
+  "built",
+  "code in scripts/updates/copper_age/copper_torch.lua, scripts/updates/copper_age/copper_lantern_chain.lua, scripts/updates/copper_age/copper_bars.lua; registered by the mod (host Lua dump): 25 blocks, 16 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_copper_aliases.lua, tests/test_copper_bulb.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_trapdoor.lua, tests/test_copper_waterlogging.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_creative_catalog_tabs.lua, tests/test_golem_brain.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: Java's green-blue copper flame particle (the game's own flame is drawn). | Not done: copper sounds (the game has no copper sound type)."
+ ],
+ "f.garden_awakens.pale_hanging_moss_eyeblossom_opens_at_night": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_hanging_moss.lua, scripts/updates/garden_awakens/eyeblossoms.lua; registered by the mod (host Lua dump): 3 blocks; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waxing_interactions.lua, tests/test_creative_catalog_tabs.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_trail_ruins.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the creaking heart's pale garden, the open one's effect on a nearby creaking and its suspicious-stew effect."
+ ],
+ "f.garden_awakens.pale_moss_block_and_carpet": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_moss_block.lua, scripts/updates/garden_awakens/pale_moss_carpet.lua; registered by the mod (host Lua dump): 2 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_copper_aliases.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_waxing_interactions.lua, tests/test_creative_catalog_tabs.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_trail_ruins.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.garden_awakens.pale_oak_wood_set": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua; registered by the mod (host Lua dump): 23 blocks, 3 items, 16 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.garden_awakens.resin_block_resin_bricks_chiseled_resin_bricks": [
+  "built",
+  "code in scripts/updates/garden_awakens/resin.lua; registered by the mod (host Lua dump): 3 blocks, 3 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.garden_awakens.resin_brick_stairs_slabs_walls": [
+  "built",
+  "code in scripts/updates/garden_awakens/resin.lua, scripts/updates/garden_awakens/resin_wall.lua; registered by the mod (host Lua dump): 3 blocks, 3 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.garden_awakens.resin_clump": [
+  "built",
+  "code in scripts/updates/garden_awakens/resin_clump.lua; registered by the mod (host Lua dump): 4 blocks, 1 items, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.mounts_of_mayhem.nautilus_zombie_nautilus_nautilus_armour_breath_of_the_nautilus": [
+  "built",
+  "code in scripts/updates/mounts_of_mayhem/nautilus.lua; registered by the mod (host Lua dump): 5 items, 2 mobs, 1 recipes; tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.mounts_of_mayhem.zombie_horseman_a_natural_zombie_horse_in_plains_savanna_snowy_plains_": [
+  "built",
+  "code in scripts/updates/mounts_of_mayhem/zombie_horseman.lua (clone natural spawn, rider by script); registered by the mod (host Lua dump): 1 mobs; tests/test_zombie_horseman.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.blackstone_family_blackstone_polished_bricks_cracked_chiseled_gilded": [
+  "built",
+  "code in scripts/updates/nether/blackstone.lua; registered by the mod (host Lua dump): 15 blocks, 12 recipes; tests/test_blocks_b.lua, tests/test_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.blackstone_stairs_slabs_walls_button_pressure_plate": [
+  "built",
+  "code in scripts/updates/nether/blackstone_slabs.lua, scripts/updates/nether/blackstone_walls.lua, scripts/updates/nether/blackstone.lua (no button or pressure plate); registered by the mod (host Lua dump): 9 blocks, 9 recipes; tests/test_blocks_b.lua, tests/test_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.chain": [
+  "built",
+  "code in scripts/updates/nether/chain_soul_lantern.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_copper_aliases.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_creative_catalog_tabs.lua, tests/test_lanterns.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.crimson_and_warped_nylium_warped_wart_block_shroomlight": [
+  "built",
+  "code in scripts/updates/nether/nether_plants.lua; registered by the mod (host Lua dump): 4 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.crimson_and_warped_stems_hyphae_planks_doors_trapdoors_fences_signs_bu": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/updates/nether/nether_wood_doors.lua, scripts/updates/nether/nether_wood_signs.lua; registered by the mod (host Lua dump): 45 blocks, 7 items, 33 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.crying_obsidian_light_10_dripping_particles": [
+  "built",
+  "code in scripts/updates/nether/crying_obsidian.lua; registered by the mod (host Lua dump): 1 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.fungi_roots_nether_sprouts_weeping_and_twisting_vines": [
+  "built",
+  "code in scripts/updates/nether/nether_fungi.lua, scripts/updates/nether/nether_vines.lua; registered by the mod (host Lua dump): 12 blocks, 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.lodestone_and_lodestone_compass": [
+  "built",
+  "code in scripts/updates/nether/lodestone.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.netherite_armour": [
+  "built",
+  "code in scripts/updates/nether/netherite_armor.lua; registered by the mod (host Lua dump): 4 items; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_spears.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.quartz_bricks_chiseled_and_cracked_nether_bricks": [
+  "built",
+  "code in scripts/updates/nether/nether_bricks.lua; registered by the mod (host Lua dump): 3 blocks, 2 recipes; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.respawn_anchor": [
+  "built",
+  "code in scripts/updates/nether/respawn_anchor.lua; registered by the mod (host Lua dump): 5 blocks, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's second-hand glowstone rule, the exact collision-box test of DismountHelper, the world-spawn fallback when the anchor was destroyed (the player is brought back to the Overworld with a chat line instead), the portal the route may make in the Net"
+ ],
+ "f.nether.soul_fire_soul_torch_soul_lantern_soul_campfire": [
+  "built",
+  "code in scripts/updates/nether/soul_fire_torch.lua, scripts/updates/nether/chain_soul_lantern.lua (no soul campfire); registered by the mod (host Lua dump): 3 blocks, 5 recipes; tests/test_backport.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_creative_catalog_tabs.lua, tests/test_environment_damage_lifecycle.lua, tests/test_lanterns.lua, tests/test_light_probe.lua, tests/test_registered_contact.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the stock fire shape (the soul fire is a cross-shaped plant block drawn with the first frame of Java's animated picture), the fire sound, soul fire from lightning or from burning a block, Fire Aspect lighting it. Java draws the floor and the four sid"
+ ],
+ "f.nether.strider_pig_class_floats_on_lava_by_script_fire_resistance_cold_skin_o": [
+  "built",
+  "code in scripts/updates/nether/strider.lua (lava float script; no fungus on a stick); registered by the mod (host Lua dump): 1 mobs; tests/test_backport.lua, tests/test_strider_use.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.target_block": [
+  "built",
+  "code in scripts/updates/nether/target.lua; registered by the mod (host Lua dump): 16 blocks, 1 recipes; tests/test_armor_trim_screen.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_chest_boat_screen.lua, tests/test_copper_aliases.lua, tests/test_copper_chest_swap.lua, tests/test_copper_golem_state.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_weathering.lua, tests/test_golem_brain.lua, tests/test_leafdecay.lua, tests/test_piglin.lua, tests/test_pottery.lua, tests/test_sapling_java_parity.lua, tests/test_smithing.lua, tests/test_spears.lua, tests/test_sulfur_cube.lua, tests/test_tree_boundaries.lua, tests/test_zombified_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.nether.zombified_piglin_new_model_and_name_java_s_piglin_body_with_zombie_arm": [
+  "built",
+  "code in scripts/updates/nether/zombified_piglin.lua (stock pigman replaced by a clone); registered by the mod (host Lua dump): 1 mobs; tests/test_zombified_piglin.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.spring_to_life.blue_and_brown_eggs_laid_by_cold_warm_chickens_thrown_hatch_variant_ch": [
+  "built",
+  "code in scripts/updates/spring_to_life/farm_variants.lua (thrown, hatch variant chicks); registered by the mod (host Lua dump): 2 items; tests/test_farm_variants.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.spring_to_life.leaf_litter_wildflowers_bush_firefly_bush_cactus_flower_short_and_tall": [
+  "built",
+  "code in scripts/updates/spring_to_life/leaf_litter.lua, scripts/updates/spring_to_life/wildflowers.lua, scripts/updates/spring_to_life/dry_plants.lua; registered by the mod (host Lua dump): 13 blocks; tests/test_backport.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_frogspawn.lua, tests/test_mangrove_propagule.lua, tests/test_registered_contact.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the firefly bush's particles and sounds, the plants' generation in deserts and badlands."
+ ],
+ "f.spring_to_life.warm_and_cold_cows_pigs_and_chickens_clone_types_with_java_s_models_an": [
+  "built",
+  "code in scripts/updates/spring_to_life/farm_variants.lua (clone types, stock animals replaced by biome); registered by the mod (host Lua dump): 6 mobs; tests/test_farm_variants.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.tiny_takeover.golden_dandelion_freezes_baby_mob_ageing": [
+  "built",
+  "code in scripts/updates/tiny_takeover/golden_dandelion.lua; registered by the mod (host Lua dump): 1 blocks; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.trails_tales.cherry_wood_set_cherry_leaves_pink_petals": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/updates/trails_tales/pink_petals.lua; registered by the mod (host Lua dump): 27 blocks, 3 items, 16 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.trails_tales.chiseled_bookshelf": [
+  "built",
+  "code in scripts/updates/trails_tales/chiseled_bookshelf.lua; registered by the mod (host Lua dump): 16 blocks, 1 recipes; tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: a hopper or dispenser reaching the books. the six slot rectangles of the north front (x0, y0, x1, y1 in 1/16, uv) as template_chiseled_bookshelf_slot_*"
+ ],
+ "f.trails_tales.hanging_signs": [
+  "built",
+  "code in scripts/updates/nether/hanging_signs.lua; registered by the mod (host Lua dump): 39 blocks, 13 items, 13 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_brushing.lua, tests/test_copper_waxing_interactions.lua, tests/test_copper_weathering.lua, tests/test_lanterns.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: text on the back (the game's sign has one side), waxing / dyeing, the back-face text colour, glowing text, signs on the ends of chains of other signs, waterlogging. id, name, log kind (custom woods: the key suffix), plank rgb (own art), vanilla log i"
+ ],
+ "f.trails_tales.pottery_sherds_20": [
+  "built",
+  "code in scripts/updates/trails_tales/pottery_sherds.lua (23 sherds); registered by the mod (host Lua dump): 23 items; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_pottery.lua, tests/test_structure_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.trails_tales.smithing_templates_and_armour_trims_18_patterns_x_11_materials_the_pat": [
+  "built",
+  "code in scripts/updates/trails_tales/armor_trims.lua (hotbar smithing, no screen); registered by the mod (host Lua dump): 18 items; tests/test_armor_trim_screen.lua, tests/test_backport.lua, tests/test_creative_catalog_tabs.lua, tests/test_structure_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.tricky_trials.copper_bulb": [
+  "built",
+  "code in scripts/updates/tricky_trials/copper_bulb.lua; registered by the mod (host Lua dump): 32 blocks, 12 recipes; tests/test_backport.lua, tests/test_copper_bulb.lua, tests/test_copper_item_lifecycle.lua, tests/test_copper_names.lua, tests/test_copper_neighbours.lua, tests/test_copper_weathering.lua, tests/test_light_probe.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.tricky_trials.crafter": [
+  "built",
+  "code in scripts/updates/tricky_trials/crafter.lua; registered by the mod (host Lua dump): 1 blocks, 1 items, 2 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: the crafting animation block state. env: get(x,y,z,slot) -> {item,aux,count}; set(x,y,z,slot,item,aux,count); add(x,y,z,item,aux,count) -> how many did not"
+ ],
+ "f.tricky_trials.tuff_stairs_slabs_walls": [
+  "built",
+  "code in scripts/updates/tricky_trials/tuff_slabs.lua, scripts/updates/tricky_trials/tuff_walls.lua; registered by the mod (host Lua dump): 11 blocks, 9 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.allay": [
+  "built",
+  "code in scripts/updates/wild/allay.lua; registered by the mod (host Lua dump): 1 mobs; tests/test_allay_collect.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.boats_with_chests_six_woods_a_chest_on_the_boat_s_back_sneak_click_ope": [
+  "built",
+  "code in scripts/updates/wild/chest_boats.lua (carrier entity; tags store; chest block on break); registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_chest_boat_screen.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.frogspawn_froglights": [
+  "built",
+  "code in scripts/updates/wild/frogspawn.lua, scripts/updates/wild/froglights.lua; registered by the mod (host Lua dump): 4 blocks; tests/test_frogspawn.lua, tests/test_mobs.lua, tests/test_tadpole_age.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.goat_horn_variants": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/goat.lua; registered by the mod (host Lua dump): 1 items; tests/test_backport.lua, tests/test_contact_damage.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.goat_horn_variants_eight_own_synthesised_instruments_7_s_cooldown_rand": [
+  "built",
+  "code in scripts/updates/caves_cliffs_1/goat.lua; registered by the mod (host Lua dump): 1 items; tests/test_backport.lua, tests/test_contact_damage.lua, tests/test_mobs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.making_mud_with_a_water_bottle_on_dirt": [
+  "built",
+  "code in scripts/updates/wild/hand_mud.lua, scripts/updates/wild/dispenser_mud.lua; registered by the mod (host Lua dump): 1 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_mangrove_propagule.lua, tests/test_trail_ruins.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.mangrove_wood_set_propagule_roots": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/updates/wild/mangrove_propagule.lua; registered by the mod (host Lua dump): 24 blocks, 3 items, 16 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.mud_brick_stairs_slabs_walls": [
+  "built",
+  "code in scripts/updates/wild/mud_slabs.lua, scripts/updates/wild/mud_brick_wall.lua; registered by the mod (host Lua dump): 3 blocks, 3 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_mangrove_propagule.lua, tests/test_trail_ruins.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.mud_sinks_2_px_packed_mud_mud_bricks": [
+  "built",
+  "code in scripts/updates/wild/mud.lua; registered by the mod (host Lua dump): 3 blocks, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_contact_damage.lua, tests/test_mangrove_propagule.lua, tests/test_trail_ruins.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.sculk_block_xp_drop_reinforced_deepslate": [
+  "built",
+  "code in scripts/updates/wild/sculk.lua; registered by the mod (host Lua dump): 2 blocks; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_sculk_resonance.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wild.tadpole_frogspawn_froglights": [
+  "built",
+  "code in scripts/updates/wild/tadpole.lua; registered by the mod (host Lua dump): 1 items, 1 mobs; tests/test_frogspawn.lua, tests/test_mobs.lua, tests/test_tadpole_age.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wilderness_bound.poplar_wood_set_and_boats": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua; registered by the mod (host Lua dump): 21 blocks, 3 items, 16 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wilderness_bound.red_shrub_shelf_mushroom_bouncy": [
+  "built",
+  "code in scripts/updates/wilderness_bound/red_shrub.lua, scripts/updates/wilderness_bound/shelf_mushroom.lua; registered by the mod (host Lua dump): 9 blocks; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not here: Java's bounce when an entity lands on it, bone meal, the rabbit stew recipe. the cell the wall is in, for a block facing f (north: the wall is south of the cell)"
+ ],
+ "f.wilderness_bound.straw_bed_single_use_skips_the_night_no_spawn_point": [
+  "built",
+  "code in scripts/updates/wilderness_bound/straw_bed.lua; registered by the mod (host Lua dump): 2 blocks, 1 recipes; tests/test_backport.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "f.wilderness_bound.wool_and_concrete_stairs_and_slabs": [
+  "built",
+  "code in scripts/updates/wilderness_bound/wool_concrete_steps.lua; registered by the mod (host Lua dump): 96 blocks, 64 recipes; tests/test_backport.lua, tests/test_sculk_resonance.lua, tests/test_sulfur_cube.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.blocks.concrete_stairs_slabs": [
+  "built",
+  "code in scripts/updates/wilderness_bound/wool_concrete_steps.lua (16 colours); registered by the mod (host Lua dump): 48 blocks, 32 recipes; no host test names it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.comparator.shelf": [
+  "built",
+  "code in scripts/updates/copper_age/shelves.lua (slot bits); registered by the mod (host Lua dump): 39 blocks, 13 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_creative_catalog_tabs.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.bamboo.button": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.door": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.fence": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.fence_gate": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.pressure_plate": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.shelf": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.bamboo.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.slab": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.stairs": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.bamboo.trapdoor": [
+  "built",
+  "code in scripts/updates/trails_tales/bamboo_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.button": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.door": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.fence": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.fence_gate": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.pressure_plate": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.shelf": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.cherry.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.slab": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.stairs": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.cherry.trapdoor": [
+  "built",
+  "code in scripts/updates/trails_tales/cherry_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_java_parity.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua, tests/test_tree_writeback.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.button": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.door": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.fence": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.fence_gate": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.pressure_plate": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.shelf": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.crimson.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.slab": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.stairs": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.crimson.trapdoor": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.button": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.door": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.fence": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.fence_gate": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.pressure_plate": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.shelf": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.mangrove.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.slab": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.stairs": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.mangrove.trapdoor": [
+  "built",
+  "code in scripts/updates/wild/mangrove_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_candles_water.lua, tests/test_farm_variants.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_mangrove_height_bounds.lua, tests/test_mangrove_propagule.lua, tests/test_mangrove_tree_fluid.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_light_gate.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.button": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.door": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.fence": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.fence_gate": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.pressure_plate": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.shelf": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.pale_oak.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.slab": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.stairs": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.pale_oak.trapdoor": [
+  "built",
+  "code in scripts/updates/garden_awakens/pale_oak_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/export_natural_tree_fixture.lua, tests/test_backport.lua, tests/test_leaf_loot.lua, tests/test_leafdecay.lua, tests/test_natural_tree_templates.lua, tests/test_sapling_edges.lua, tests/test_sapling_growth_safety.lua, tests/test_sapling_reopen.lua, tests/test_tree_boundaries.lua, tests/test_tree_negative_boundary.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.button": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.door": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.fence": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.fence_gate": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.pressure_plate": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.shelf": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.poplar.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.slab": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.stairs": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.poplar.trapdoor": [
+  "built",
+  "code in scripts/updates/wilderness_bound/poplar_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua, tests/test_leaf_loot.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.button": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.door": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/doors.lua; registered by the mod (host Lua dump): 1 items, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.fence": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.fence_gate": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.pressure_plate": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.shelf": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/updates/copper_age/shelves.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4. The file itself says: Not done: waterlogging (a 1.95 cell holds one block id: no water in the same cell without engine work), the comparator's side check (the 1"
+ ],
+ "x.wood.warped.sign_and_hanging_sign": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/signs.lua; registered by the mod (host Lua dump): 2 items, 2 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.slab": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.stairs": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ],
+ "x.wood.warped.trapdoor": [
+  "built",
+  "code in scripts/updates/nether/nether_wood.lua, scripts/lib/woodset.lua; registered by the mod (host Lua dump): 1 blocks, 1 recipes; tests/test_backport.lua, tests/test_blocks_b.lua name it. Host tests are mocks, not the game, and say nothing about Java; not run on a PS4"
+ ]
+}

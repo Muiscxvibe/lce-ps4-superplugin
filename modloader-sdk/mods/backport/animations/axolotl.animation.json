@@ -1,0 +1,85 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.axolotl.blend": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            "((((((query.head_x_rotation * 0.017453292) + (0.13 * math.sin((((query.life_time * 20) * 0.33) * 57.29578)))) * math.min(query.factor3, query.factor1)) + ((-0.15 + (0.075 * math.cos((((query.life_time * 20) * 0.075) * 57.29578)))) * math.min((1.0 - query.factor3), query.factor1))) + (-0.15 * query.factor0)) * 57.29578)",
+            "(-(((-query.head_y_rotation) * 0.017453292) * 57.29578))",
+            "(-((0.35 * query.factor0) * 57.29578))"
+          ],
+          "position": [
+            0,
+            "(-(((19.5 - ((0.45 * math.cos((((query.life_time * 20) * 0.33) * 57.29578))) * math.min(query.factor3, query.factor1))) - ((math.sin((((query.life_time * 20) * 0.075) * 57.29578)) * 0.15) * math.min((1.0 - query.factor3), query.factor1))) - 19.5))",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "((((0.0 - (((0.13 * math.sin((((query.life_time * 20) * 0.33) * 57.29578))) * 1.8) * math.min(query.factor3, query.factor1))) - ((-0.15 + (0.075 * math.cos((((query.life_time * 20) * 0.075) * 57.29578)))) * math.min((1.0 - query.factor3), query.factor1))) + ((-0.09 * ((math.sin((((query.life_time * 20) * 0.09) * 57.29578)) * math.sin((((query.life_time * 20) * 0.09) * 57.29578))) - (2.0 * math.sin((((query.life_time * 20) * 0.09) * 57.29578))))) * math.min((1.0 - query.factor3), query.factor2))) * 57.29578)",
+            "(-(((0.09 * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) * math.min(query.factor3, query.factor2)) * 57.29578))",
+            "(-((-0.2 * math.min((1.0 - query.factor3), query.factor2)) * 57.29578))"
+          ]
+        },
+        "left_front_leg": {
+          "rotation": [
+            "((((((1.8849558 * math.min(query.factor3, query.factor1)) + ((0.7853982 - (math.cos((((query.life_time * 20) * 0.075) * 57.29578)) * 0.2)) * math.min((1.0 - query.factor3), query.factor1))) + (1.0995574 * math.min(query.factor3, query.factor2))) + (0.8 * math.min((1.0 - query.factor3), query.factor2))) + (0.7853982 * query.factor0)) * 57.29578)",
+            "(-((((((((-0.2 * math.cos((((query.life_time * 20) * 0.33) * 57.29578))) - 0.1) * math.min(query.factor3, query.factor1)) + (2.042035 * math.min((1.0 - query.factor3), query.factor1))) + ((1.5707964 - (0.7 * math.cos((((query.life_time * 20) * 0.11) * 57.29578)))) * math.min(query.factor3, query.factor2))) + (2.3 * math.min((1.0 - query.factor3), query.factor2))) + (2.042035 * query.factor0)) * 57.29578))",
+            "(-(((1.5707964 * math.min(query.factor3, query.factor1)) - (0.5 * math.min((1.0 - query.factor3), query.factor2))) * 57.29578))"
+          ]
+        },
+        "left_gills": {
+          "rotation": [
+            0,
+            "(-(((((((0.3 * math.sin((((query.life_time * 20) * 0.33) * 57.29578))) + 0.9) * math.min(query.factor3, query.factor1)) + (((-0.3 * math.cos((((query.life_time * 20) * 0.075) * 57.29578))) - 0.19) * math.min((1.0 - query.factor3), query.factor1))) - ((0.6 - (0.08 * ((math.cos((((query.life_time * 20) * 0.11) * 57.29578)) * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) + (2.0 * math.sin((((query.life_time * 20) * 0.11) * 57.29578)))))) * math.min(query.factor3, query.factor2))) - ((0.6 + (0.05 * ((math.cos((((query.life_time * 20) * 0.09) * 57.29578)) * math.cos((((query.life_time * 20) * 0.09) * 57.29578))) - (3.0 * math.sin((((query.life_time * 20) * 0.09) * 57.29578)))))) * math.min((1.0 - query.factor3), query.factor2))) * 57.29578))",
+            0
+          ]
+        },
+        "left_hind_leg": {
+          "rotation": [
+            "((((((1.8849558 * math.min(query.factor3, query.factor1)) + ((2.3561945 - (math.cos((((query.life_time * 20) * 0.075) * 57.29578)) * 0.11)) * math.min((1.0 - query.factor3), query.factor1))) + (0.9424779 * math.min(query.factor3, query.factor2))) + (1.1 * math.min((1.0 - query.factor3), query.factor2))) + (1.4137167 * query.factor0)) * 57.29578)",
+            "(-(((((((-0.4 * math.sin((((query.life_time * 20) * 0.33) * 57.29578))) * math.min(query.factor3, query.factor1)) + (0.47123894 * math.min((1.0 - query.factor3), query.factor1))) + ((1.5 - (((math.cos((((query.life_time * 20) * 0.11) * 57.29578)) * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) - (2.0 * math.cos((((query.life_time * 20) * 0.11) * 57.29578)))) / 5.0)) * math.min(query.factor3, query.factor2))) + math.min((1.0 - query.factor3), query.factor2)) + (1.0995574 * query.factor0)) * 57.29578))",
+            "(-(((((1.5707964 * math.min(query.factor3, query.factor1)) + (1.7278761 * math.min((1.0 - query.factor3), query.factor1))) + (-0.1 * math.min(query.factor3, query.factor2))) + (0.7853982 * query.factor0)) * 57.29578))"
+          ]
+        },
+        "right_front_leg": {
+          "rotation": [
+            "(((1.0995574 * math.min(query.factor3, query.factor2)) + ((((((1.8849558 * math.min(query.factor3, query.factor1)) + ((0.7853982 - (math.cos((((query.life_time * 20) * 0.075) * 57.29578)) * 0.2)) * math.min((1.0 - query.factor3), query.factor1))) + (1.0995574 * math.min(query.factor3, query.factor2))) + (0.8 * math.min((1.0 - query.factor3), query.factor2))) + (0.7853982 * query.factor0)) * (1.0 - math.min(query.factor2, query.factor3)))) * 57.29578)",
+            "(-((((-1.5707964 - (0.7 * math.cos((((query.life_time * 20) * 0.11) * 57.29578)))) * math.min(query.factor3, query.factor2)) + ((-(((((((-0.2 * math.cos((((query.life_time * 20) * 0.33) * 57.29578))) - 0.1) * math.min(query.factor3, query.factor1)) + (2.042035 * math.min((1.0 - query.factor3), query.factor1))) + ((1.5707964 - (0.7 * math.cos((((query.life_time * 20) * 0.11) * 57.29578)))) * math.min(query.factor3, query.factor2))) + (2.3 * math.min((1.0 - query.factor3), query.factor2))) + (2.042035 * query.factor0))) * (1.0 - math.min(query.factor2, query.factor3)))) * 57.29578))",
+            "(-(((-((1.5707964 * math.min(query.factor3, query.factor1)) - (0.5 * math.min((1.0 - query.factor3), query.factor2)))) * (1.0 - math.min(query.factor2, query.factor3))) * 57.29578))"
+          ]
+        },
+        "right_gills": {
+          "rotation": [
+            0,
+            "(-(((((0.0 - (((0.3 * math.sin((((query.life_time * 20) * 0.33) * 57.29578))) + 0.9) * math.min(query.factor3, query.factor1))) - (((-0.3 * math.cos((((query.life_time * 20) * 0.075) * 57.29578))) - 0.19) * math.min((1.0 - query.factor3), query.factor1))) + ((0.6 - (0.08 * ((math.cos((((query.life_time * 20) * 0.11) * 57.29578)) * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) + (2.0 * math.sin((((query.life_time * 20) * 0.11) * 57.29578)))))) * math.min(query.factor3, query.factor2))) + ((0.6 + (0.05 * ((math.cos((((query.life_time * 20) * 0.09) * 57.29578)) * math.cos((((query.life_time * 20) * 0.09) * 57.29578))) - (3.0 * math.sin((((query.life_time * 20) * 0.09) * 57.29578)))))) * math.min((1.0 - query.factor3), query.factor2))) * 57.29578))",
+            0
+          ]
+        },
+        "right_hind_leg": {
+          "rotation": [
+            "(((0.9424779 * math.min(query.factor3, query.factor2)) + ((((((1.8849558 * math.min(query.factor3, query.factor1)) + ((2.3561945 - (math.cos((((query.life_time * 20) * 0.075) * 57.29578)) * 0.11)) * math.min((1.0 - query.factor3), query.factor1))) + (0.9424779 * math.min(query.factor3, query.factor2))) + (1.1 * math.min((1.0 - query.factor3), query.factor2))) + (1.4137167 * query.factor0)) * (1.0 - math.min(query.factor2, query.factor3)))) * 57.29578)",
+            "(-((((-1.0 - (((math.cos((((query.life_time * 20) * 0.11) * 57.29578)) * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) - (2.0 * math.cos((((query.life_time * 20) * 0.11) * 57.29578)))) / 5.0)) * math.min(query.factor3, query.factor2)) + ((-((((((-0.4 * math.sin((((query.life_time * 20) * 0.33) * 57.29578))) * math.min(query.factor3, query.factor1)) + (0.47123894 * math.min((1.0 - query.factor3), query.factor1))) + ((1.5 - (((math.cos((((query.life_time * 20) * 0.11) * 57.29578)) * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) - (2.0 * math.cos((((query.life_time * 20) * 0.11) * 57.29578)))) / 5.0)) * math.min(query.factor3, query.factor2))) + math.min((1.0 - query.factor3), query.factor2)) + (1.0995574 * query.factor0))) * (1.0 - math.min(query.factor2, query.factor3)))) * 57.29578))",
+            "(-(((-((((1.5707964 * math.min(query.factor3, query.factor1)) + (1.7278761 * math.min((1.0 - query.factor3), query.factor1))) + (-0.1 * math.min(query.factor3, query.factor2))) + (0.7853982 * query.factor0))) * (1.0 - math.min(query.factor2, query.factor3))) * 57.29578))"
+          ]
+        },
+        "tail": {
+          "rotation": [
+            0,
+            "(-((((((0.3 * math.cos(((((query.life_time * 20) * 0.33) * 0.9) * 57.29578))) * math.min(query.factor3, query.factor1)) + ((0.5 * math.cos((((query.life_time * 20) * 0.075) * 57.29578))) * math.min((1.0 - query.factor3), query.factor1))) + ((0.09 * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) * math.min(query.factor3, query.factor2))) + ((-0.1 + (0.1 * ((math.sin((((query.life_time * 20) * 0.09) * 57.29578)) * math.sin((((query.life_time * 20) * 0.09) * 57.29578))) - (2.0 * math.sin((((query.life_time * 20) * 0.09) * 57.29578)))))) * math.min((1.0 - query.factor3), query.factor2))) * 57.29578))",
+            0
+          ]
+        },
+        "top_gills": {
+          "rotation": [
+            "(((((((-0.5 * math.sin((((query.life_time * 20) * 0.33) * 57.29578))) - 0.8) * math.min(query.factor3, query.factor1)) + ((0.2 * math.cos((((query.life_time * 20) * 0.075) * 57.29578))) * math.min((1.0 - query.factor3), query.factor1))) + ((0.6 - (0.08 * ((math.cos((((query.life_time * 20) * 0.11) * 57.29578)) * math.cos((((query.life_time * 20) * 0.11) * 57.29578))) + (2.0 * math.sin((((query.life_time * 20) * 0.11) * 57.29578)))))) * math.min(query.factor3, query.factor2))) + ((0.6 + (0.05 * ((math.cos((((query.life_time * 20) * 0.09) * 57.29578)) * math.cos((((query.life_time * 20) * 0.09) * 57.29578))) - (3.0 * math.sin((((query.life_time * 20) * 0.09) * 57.29578)))))) * math.min((1.0 - query.factor3), query.factor2))) * 57.29578)",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}
