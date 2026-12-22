@@ -1,19 +1,19 @@
 {
   "items": [
     {
-      "description": "Official build r10-public-20261221193035",
+      "description": "Official build r10-public-20261222014828",
       "files": [
         {
           "asset": "mc195_lce_session.prx",
           "path": "mc195_lce_session.prx",
-          "sha256": "ccdc0c41a0118532c1955eec18dca88cc8d116fbab910e47e9d488e2368b2e16",
-          "size": 18850000,
-          "url": "https://github.com/Muiscxvibe/lce-ps4-superplugin/releases/download/session-plugin-v20261221193035/mc195_lce_session.prx"
+          "sha256": "c2f5268d101c4ba2ce745290200aeb4de5d7868c1649de8ac31f0827aec02be1",
+          "size": 18883184,
+          "url": "https://github.com/Muiscxvibe/lce-ps4-superplugin/releases/download/session-plugin-v20261222014828/mc195_lce_session.prx"
         }
       ],
       "id": "session-plugin",
       "name": "LCE Server plugin",
-      "version": "20261221193035"
+      "version": "20261222014828"
     }
   ],
   "repo": "plugin",
