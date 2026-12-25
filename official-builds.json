@@ -11,6 +11,10 @@
     "r10-public-20261225202357": {
       "prx_sha256": "be5d5f8989e66288666aab980c2ea894dd2876a4e361ecd6d3aae0f686b8f9ae",
       "anticheat": 3
+    },
+    "r10-public-20261225221538": {
+      "prx_sha256": "73c93c028de58c5ea1bab5e6fd9c6b089a0c946ba43b39c5c6effe921a7c6e07",
+      "anticheat": 3
     }
   },
   "outdated_plugin_builds": [
@@ -66,5 +70,6 @@
   "game_version": [
     "01.95",
     "unknown"
-  ]
+  ],
+  "current_ps5": "r10-public-20261225221538"
 }

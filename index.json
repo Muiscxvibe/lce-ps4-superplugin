@@ -14,6 +14,21 @@
       "id": "session-plugin",
       "name": "LCE Server plugin",
       "version": "20261225202357"
+    },
+    {
+      "description": "Official build r10-public-20261225221538",
+      "files": [
+        {
+          "asset": "mc195_lce_session_ps5.prx",
+          "path": "mc195_lce_session.prx",
+          "sha256": "73c93c028de58c5ea1bab5e6fd9c6b089a0c946ba43b39c5c6effe921a7c6e07",
+          "size": 21101024,
+          "url": "https://github.com/Muiscxvibe/lce-ps4-superplugin/releases/download/session-plugin-ps5-v20261225221538/mc195_lce_session_ps5.prx"
+        }
+      ],
+      "id": "session-plugin-ps5",
+      "name": "LCE Server plugin (PS5)",
+      "version": "20261225221538"
     }
   ],
   "repo": "plugin",
